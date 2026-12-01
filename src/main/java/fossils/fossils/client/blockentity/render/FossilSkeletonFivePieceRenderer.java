@@ -1099,9 +1099,9 @@ public class FossilSkeletonFivePieceRenderer implements BlockEntityRenderer<Foss
                 pose.translate(0F, 2.5F, 0F);
             }
             case JIANCHANGNATHUS -> {
-                scale = 0.24F;
+                scale = 0.13F;
                 pose.scale(-scale, -scale, scale);
-                pose.translate(0F, 2.67F, 0F);
+                pose.translate(0F, 6.13F, 0F);
             }
             case STEGOUROS -> {
                 scale = 0.64F;
@@ -1179,9 +1179,9 @@ public class FossilSkeletonFivePieceRenderer implements BlockEntityRenderer<Foss
                 pose.translate(0F, 9.75F, 0F);
             }
             case CHAOYANGOPTERUS -> {
-                scale = 0.44F;
+                scale = 0.19F;
                 pose.scale(-scale, -scale, scale);
-                pose.translate(0F, 0.8F, 0F);
+                pose.translate(0F, 3.78F, 0F);
             }
             case CAIUAJARA -> {
                 scale = 0.24F;
@@ -1234,9 +1234,9 @@ public class FossilSkeletonFivePieceRenderer implements BlockEntityRenderer<Foss
                 pose.translate(0F, 8.5F, 0F);
             }
             case MEILIFEILONG -> {
-                scale = 0.48F;
+                scale = 0.23F;
                 pose.scale(-scale, -scale, scale);
-                pose.translate(0F, 0.58F, 0F);
+                pose.translate(0F, 2.83F, 0F);
             }
             case CARTORHYNCHUS -> {
                 scale = 0.17F;
@@ -1244,14 +1244,14 @@ public class FossilSkeletonFivePieceRenderer implements BlockEntityRenderer<Foss
                 pose.translate(0F, 3F, 0F);
             }
             case HUAXIADRACO -> {
-                scale = 0.32F;
+                scale = 0.24F;
                 pose.scale(-scale, -scale, scale);
-                pose.translate(0F, 1.6F, 0F);
+                pose.translate(0F, 2.67F, 0F);
             }
             case SHENZHOUPTERUS -> {
-                scale = 0.34F;
+                scale = 0.14F;
                 pose.scale(-scale, -scale, scale);
-                pose.translate(0F, 0.5F, 0F);
+                pose.translate(0F, 4.5F, 0F);
             }
             case PROBURNETIA -> {
                 scale = 0.32F;

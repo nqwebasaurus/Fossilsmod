@@ -773,9 +773,9 @@ public class FossilSkeletonFifteenPieceRenderer implements BlockEntityRenderer<F
             pose.scale(-scale, -scale, scale);
             pose.translate(0F, -0.45F, 0F);
         } else if (FossilSkeletonFifteenPieceBlock$type == FossilSkeletonFifteenPieceBlock.Types.CERATOSAURUSDENTISULCATUS) {
-            float scale = 0.87F;
+            float scale = 0.7F;
             pose.scale(-scale, -scale, scale);
-            pose.translate(0F, -0.35F, 0F);
+            pose.translate(0F, -0.05F, 0F);
         } else if (FossilSkeletonFifteenPieceBlock$type == FossilSkeletonFifteenPieceBlock.Types.YINGSHANOSAURUS) {
             float scale = 1F;
             pose.scale(-scale, -scale, scale);

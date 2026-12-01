@@ -1167,9 +1167,9 @@ public class FossilSkeletonTenPieceRenderer implements BlockEntityRenderer<Fossi
             pose.scale(-scale, -scale, scale);
             pose.translate(0F, -0.06F, 0F);
         } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.GUANLONG) {
-            float scale = 0.68F;
+            float scale = 0.37F;
             pose.scale(-scale, -scale, scale);
-            pose.translate(0F, -0.03F, 0F);
+            pose.translate(0F, 1.2F, 0F);
         } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.ICHTHYOSAURUS) {
             float scale = 0.48F;
             pose.scale(-scale, -scale, scale);
@@ -1327,9 +1327,9 @@ public class FossilSkeletonTenPieceRenderer implements BlockEntityRenderer<Fossi
             pose.scale(-scale, -scale, scale);
             pose.translate(0F, 0.27F, 0F);
         } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.PTERODAUSTRO) {
-            float scale = 0.62F;
+            float scale = 0.26F;
             pose.scale(-scale, -scale, scale);
-            pose.translate(0F, 0.13F, 0F);
+            pose.translate(0F, 2.32F, 0F);
         } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.SIMOLESTES) {
             float scale = 1F;
             pose.scale(-scale, -scale, scale);
@@ -1375,9 +1375,9 @@ public class FossilSkeletonTenPieceRenderer implements BlockEntityRenderer<Fossi
             pose.scale(-scale, -scale, scale);
             pose.translate(0F, 1F, 0F);
         } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.PROCERATOSAURUS) {
-            float scale = 0.463F;
+            float scale = 0.32F;
             pose.scale(-scale, -scale, scale);
-            pose.translate(0F, 0.67F, 0F);
+            pose.translate(0F, 1.6F, 0F);
         } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.CHUNGKINGOSAURUS) {
             float scale = 0.64F;
             pose.scale(-scale, -scale, scale);
@@ -1447,9 +1447,9 @@ public class FossilSkeletonTenPieceRenderer implements BlockEntityRenderer<Fossi
             pose.scale(-scale, -scale, scale);
             pose.translate(0F, 0.53F, 0F);
         } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.HAMIPTERUS) {
-            float scale = 0.72F;
+            float scale = 0.31F;
             pose.scale(-scale, -scale, scale);
-            pose.translate(0F, -0.1F, 0F);
+            pose.translate(0F, 1.72F, 0F);
         } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.SECODONTOSAURUS) {
             float scale = 0.2F;
             pose.scale(-scale, -scale, scale);
@@ -1479,9 +1479,9 @@ public class FossilSkeletonTenPieceRenderer implements BlockEntityRenderer<Fossi
             pose.scale(-scale, -scale, scale);
             pose.translate(0F, -0.3F, 0F);
         } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.DSUNGARIPTERUS) {
-            float scale = 0.47F;
+            float scale = 0.31F;
             pose.scale(-scale, -scale, scale);
-            pose.translate(0F, -0.3F, 0F);
+            pose.translate(0F, 1.72F, 0F);
         } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.LAJASVENATOR) {
             float scale = 0.37F;
             pose.scale(-scale, -scale, scale);
@@ -1519,9 +1519,9 @@ public class FossilSkeletonTenPieceRenderer implements BlockEntityRenderer<Fossi
             pose.scale(-scale, -scale, scale);
             pose.translate(0F, 0.86F, 0F);
         } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.EUSTREPTOSPONDYLUS) {
-            float scale = 0.8F;
+            float scale = 0.64F;
             pose.scale(-scale, -scale, scale);
-            pose.translate(0F, -0.2F, 0F);
+            pose.translate(0F, 0.13F, 0F);
         } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.ORNITHOLESTES) {
             float scale = 0.52F;
             pose.scale(-scale, -scale, scale);
