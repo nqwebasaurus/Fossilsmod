@@ -1149,9 +1149,9 @@ public class FossilSkeletonFivePieceRenderer implements BlockEntityRenderer<Foss
                 pose.translate(0F, 3.5F, 0F);
             }
             case IKRANDRACO -> {
-                scale = 0.36F;
+                scale = 0.14F;
                 pose.scale(-scale, -scale, scale);
-                pose.translate(0F, 0F, 0F);
+                pose.translate(0F, 3F, 0F);
             }
             case LAGOSUCHUS -> {
                 scale = 0.145F;

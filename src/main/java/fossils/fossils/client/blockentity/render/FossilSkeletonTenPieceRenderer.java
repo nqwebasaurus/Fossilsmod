@@ -1455,7 +1455,7 @@ public class FossilSkeletonTenPieceRenderer implements BlockEntityRenderer<Fossi
             pose.scale(-scale, -scale, scale);
             pose.translate(0F, 3.52F, 0F);
         } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.HALISKIA) {
-            float scale = 0.64F;
+            float scale = 0.31F;
             pose.scale(-scale, -scale, scale);
             pose.translate(0F, -1.84F, 0F);
         } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.QIANOSUCHUS) {
@@ -1471,13 +1471,13 @@ public class FossilSkeletonTenPieceRenderer implements BlockEntityRenderer<Fossi
             pose.scale(-scale, -scale, scale);
             pose.translate(0F, 1.4F, 0F);
         } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.BARBOSANIA) {
-            float scale = 0.47F;
+            float scale = 0.2F;
             pose.scale(-scale, -scale, scale);
-            pose.translate(0F, 0.65F, 0F);
+            pose.translate(0F, 3.5F, 0F);
         } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.ANHANGUERA) {
-            float scale = 0.64F;
+            float scale = 0.34F;
             pose.scale(-scale, -scale, scale);
-            pose.translate(0F, -0.3F, 0F);
+            pose.translate(0F, 0.8F, 0F);
         } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.DSUNGARIPTERUS) {
             float scale = 0.31F;
             pose.scale(-scale, -scale, scale);
