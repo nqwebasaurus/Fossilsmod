@@ -1,5 +1,5 @@
 {
-  "parent": "fossils:fossils/general/feliformia",
+  "parent": "fossils:fossils/general/herpestoidea",
   "criteria": {
     "finish_hyaenidae": {
       "trigger": "minecraft:tick"

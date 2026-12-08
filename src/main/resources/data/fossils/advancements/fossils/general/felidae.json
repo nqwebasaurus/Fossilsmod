@@ -1,5 +1,5 @@
 {
-  "parent": "fossils:fossils/general/feliformia",
+  "parent": "fossils:fossils/general/aeluroidea",
   "criteria": {
     "finish_felidae": {
       "trigger": "minecraft:tick"

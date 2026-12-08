@@ -1,5 +1,5 @@
 {
-  "parent": "fossils:fossils/general/ferungulata",
+  "parent": "fossils:fossils/general/ferae",
   "criteria": {
     "finish_carnivora": {
       "trigger": "minecraft:tick"
