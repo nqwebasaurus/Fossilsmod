@@ -91,6 +91,8 @@ import fossils.fossils.client.blockentity.model.effigia.EffigiaFossilFrameModel;
 import fossils.fossils.client.blockentity.model.effigia.EffigiaFossilModel;
 import fossils.fossils.client.blockentity.model.elginia.ElginiaFossilFrameModel;
 import fossils.fossils.client.blockentity.model.elginia.ElginiaFossilModel;
+import fossils.fossils.client.blockentity.model.enhydra.EnhydraFossilFrameModel;
+import fossils.fossils.client.blockentity.model.enhydra.EnhydraFossilModel;
 import fossils.fossils.client.blockentity.model.eocursor.EocursorFossilFrameModel;
 import fossils.fossils.client.blockentity.model.eocursor.EocursorFossilModel;
 import fossils.fossils.client.blockentity.model.eomorphippus.EomorphippusFossilFrameModel;
@@ -424,6 +426,7 @@ public class FossilSkeletonFivePieceRenderer implements BlockEntityRenderer<Foss
 		type.put(EOMORPHIPPUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/eomorphippus/stage_0.png"));
 		type.put(PRIOSPHENODON, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/priosphenodon/stage_0.png"));
 		type.put(ALNASHETRI, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/alnashetri/stage_0.png"));
+		type.put(ENHYDRA, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/enhydra/stage_0.png"));
 	});
 	public static final Map<FossilSkeletonFivePieceBlock.Type, ResourceLocation> FRAME_BY_TYPE = Util.make(Maps.newHashMap(), (type) -> {
 		type.put(EUNOTOSAURUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/eunotosaurus/frame.png"));
@@ -557,6 +560,7 @@ public class FossilSkeletonFivePieceRenderer implements BlockEntityRenderer<Foss
 		type.put(EOMORPHIPPUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/eomorphippus/frame.png"));
 		type.put(PRIOSPHENODON, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/priosphenodon/frame.png"));
 		type.put(ALNASHETRI, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/alnashetri/frame.png"));
+		type.put(ENHYDRA, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/enhydra/frame.png"));
 	});
 	public static Map<FossilSkeletonFivePieceBlock.Type, SkullModelBase> createFossilRenderers(EntityModelSet p_173662_) {
 		ImmutableMap.Builder<FossilSkeletonFivePieceBlock.Type, SkullModelBase> builder = ImmutableMap.builder();
@@ -691,6 +695,7 @@ public class FossilSkeletonFivePieceRenderer implements BlockEntityRenderer<Foss
 		builder.put(EOMORPHIPPUS, new EomorphippusFossilModel(p_173662_.bakeLayer(ClientEvents.EOMORPHIPPUS)));
 		builder.put(PRIOSPHENODON, new PriosphenodonFossilModel(p_173662_.bakeLayer(ClientEvents.PRIOSPHENODON)));
 		builder.put(ALNASHETRI, new AlnashetriFossilModel(p_173662_.bakeLayer(ClientEvents.ALNASHETRI)));
+		builder.put(ENHYDRA, new EnhydraFossilModel(p_173662_.bakeLayer(ClientEvents.ENHYDRA)));
 		return builder.build();
 	}
 
@@ -827,6 +832,7 @@ public class FossilSkeletonFivePieceRenderer implements BlockEntityRenderer<Foss
 		builder.put(EOMORPHIPPUS, new EomorphippusFossilFrameModel(p_173662_.bakeLayer(ClientEvents.EOMORPHIPPUS_FRAME)));
 		builder.put(PRIOSPHENODON, new PriosphenodonFossilFrameModel(p_173662_.bakeLayer(ClientEvents.PRIOSPHENODON_FRAME)));
 		builder.put(ALNASHETRI, new AlnashetriFossilFrameModel(p_173662_.bakeLayer(ClientEvents.ALNASHETRI_FRAME)));
+		builder.put(ENHYDRA, new EnhydraFossilFrameModel(p_173662_.bakeLayer(ClientEvents.ENHYDRA_FRAME)));
 		return builder.build();
 	}
 
@@ -1534,6 +1540,12 @@ public class FossilSkeletonFivePieceRenderer implements BlockEntityRenderer<Foss
 				pose.scale(-scale, -scale, scale);
 				pose.translate(0F, 12.77F, 0F);
 			}
+
+			case ENHYDRA -> {
+				scale = 0.38F;
+				pose.scale(-scale, -scale, scale);
+				pose.translate(0F, -0.45F, 0F);
+			}
 			default -> throw new IllegalStateException("Unexpected value: " + type);
         }
 		VertexConsumer vertexconsumer = p_173668_.getBuffer(p_173671_);
@@ -1806,6 +1818,8 @@ public class FossilSkeletonFivePieceRenderer implements BlockEntityRenderer<Foss
 			resourceLocation = new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/priosphenodon/stage_" + fossilLevel + ".png");
 		} else if (type == ALNASHETRI) {
 			resourceLocation = new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/alnashetri/stage_" + fossilLevel + ".png");
+		} else if (type == ENHYDRA) {
+			resourceLocation = new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/enhydra/stage_" + fossilLevel + ".png");
 		} else resourceLocation = SKIN_BY_TYPE.get(type);
 		return RenderType.entityCutoutNoCullZOffset(resourceLocation);
 	}

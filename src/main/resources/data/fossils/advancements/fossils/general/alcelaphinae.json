@@ -1,0 +1,24 @@
+{
+  "parent": "fossils:fossils/general/bovids",
+  "criteria": {
+    "finish_alcelaphinae": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.fossils.alcelaphinae.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "fossils:advancement_line"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.fossils.alcelaphinae.title"
+    }
+  },
+  "sends_telemetry_event": true
+}

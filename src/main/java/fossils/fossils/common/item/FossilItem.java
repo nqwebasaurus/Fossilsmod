@@ -140,6 +140,10 @@ public class FossilItem extends BlockItem {
 			tooltip.add(Component.translatable("Spectral Bat"));
 
 		}
+		if (stack.getItem() == FossilItems.ENHYDRA.get()) {
+			tooltip.add(Component.translatable("Sea Otter"));
+
+		}
 	}
 	
 }

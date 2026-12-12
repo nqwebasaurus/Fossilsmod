@@ -59,6 +59,9 @@
 		"fossils:glossotherium_fossil",
 		"fossils:argentavis_fossil",
 		"fossils:borhyaena_fossil",
-		"fossils:piscogavialis_fossil"
+		"fossils:piscogavialis_fossil",
+		"fossils:zygomaturus_fossil",
+		"fossils:enhydra_fossil",
+		"fossils:celebochoerus_fossil"
 	]
 }

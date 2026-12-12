@@ -175,6 +175,9 @@
 		"fossils:dakosaurusandiniensis_fossil",
 		"fossils:ardipithecus_fossil",
 		"fossils:paradolichopithecus_fossil",
-		"fossils:bicentenaria_fossil"
+		"fossils:bicentenaria_fossil",
+		"fossils:zygomaturus_fossil",
+		"fossils:rusingoryx_fossil",
+		"fossils:celebochoerus_fossil"
 	]
 }

@@ -306,6 +306,7 @@
 	"block.fossils.eomorphippus_fossil": "Eomorphippus Fossil",
 	"block.fossils.priosphenodon_fossil": "Priosphenodon Fossil",
 	"block.fossils.alnashetri_fossil": "Alnashetri Fossil",
+	"block.fossils.enhydra_fossil": "Enhydra Fossil",
 	"block.fossils.kentrosaurus_fossil": "Kentrosaurus Fossil",
 	"block.fossils.endothiodonbathystoma_fossil": "Endothiodon bathystoma Fossil",
 	"block.fossils.dimetrodongrandis_fossil": "Dimetrodon grandis Fossil",
@@ -477,6 +478,9 @@
 	"block.fossils.ardipithecus_fossil": "Ardipithecus Fossil",
 	"block.fossils.paradolichopithecus_fossil": "Paradolichopithecus Fossil",
 	"block.fossils.bicentenaria_fossil": "Bicentenaria Fossil",
+	"block.fossils.zygomaturus_fossil": "Zygomaturus Fossil",
+	"block.fossils.rusingoryx_fossil": "Rusingoryx Fossil",
+	"block.fossils.celebochoerus_fossil": "Celebochoerus Fossil",
 	"block.fossils.poposaurus_fossil": "Poposaurus Fossil",
 	"block.fossils.nigerpeton_fossil": "Nigerpeton Fossil",
 	"block.fossils.stahleckeria_fossil": "Stahleckeria Fossil",
@@ -1267,6 +1271,14 @@
 	"advancements.fossils.viverroidea.description": "Viverroidea",
 	"advancements.fossils.herpestoidea.title": "THE FOSSA ARE COMING",
 	"advancements.fossils.herpestoidea.description": "Herpestoidea",
+	"advancements.fossils.diprotodontoidea.title": "Cow-ala",
+	"advancements.fossils.diprotodontoidea.description": "Diprotodontoidea",
+	"advancements.fossils.musteloidea.title": "Badger Badger Badger...",
+	"advancements.fossils.musteloidea.description": "Musteloidea",
+	"advancements.fossils.lutrinae.title": "Friends from the Otter side",
+	"advancements.fossils.lutrinae.description": "Lutrinae",
+	"advancements.fossils.alcelaphinae.title": "Cows by Salvador Dalí",
+	"advancements.fossils.alcelaphinae.description": "Alcelaphinae",
 
 
 	"advancements.fossils.pelecanimimus.title": "Pelican Mimic",
@@ -2262,5 +2274,13 @@
 	"advancements.fossils.bicentenaria.title": "Two hundred year Anniversary",
 	"advancements.fossils.bicentenaria.description": "Complete a Bicentenaria skeleton",
 	"advancements.fossils.alnashetri.title": "Slender Thighs",
-	"advancements.fossils.alnashetri.description": "Complete an Alnashetri skeleton"
+	"advancements.fossils.alnashetri.description": "Complete an Alnashetri skeleton",
+	"advancements.fossils.zygomaturus.title": "Big Cheekbones",
+	"advancements.fossils.zygomaturus.description": "Complete a Zygomaturus skeleton",
+	"advancements.fossils.enhydra.title": "Sea Otter",
+	"advancements.fossils.enhydra.description": "Complete an Enhydra skeleton",
+	"advancements.fossils.rusingoryx.title": "Antilope from Rusinga Island",
+	"advancements.fossils.rusingoryx.description": "Complete a Rusingoryx skeleton",
+	"advancements.fossils.celebochoerus.title": "Pig of Celebes",
+	"advancements.fossils.celebochoerus.description": "Complete a Celebochoerus skeleton"
 }

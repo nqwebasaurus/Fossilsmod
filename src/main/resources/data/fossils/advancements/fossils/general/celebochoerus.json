@@ -1,0 +1,54 @@
+{
+  "parent": "fossils:fossils/general/suina",
+  "criteria": {
+    "finish_celebochoerus": {
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "fossils:celebochoerus_fossil"
+                ],
+                "state": {
+                  "fossil_level": "9"
+                }
+              }
+            }
+          },
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": [
+                "fossils:celebochoerus_fossil"
+              ]
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:item_used_on_block"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.fossils.celebochoerus.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "fossils:celebochoerus_fossil"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.fossils.celebochoerus.title"
+    }
+  },
+  "requirements": [
+    [
+      "finish_celebochoerus"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

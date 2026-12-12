@@ -1,0 +1,54 @@
+{
+  "parent": "fossils:fossils/general/diprotodontoidea",
+  "criteria": {
+    "finish_zygomaturus": {
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "fossils:zygomaturus_fossil"
+                ],
+                "state": {
+                  "fossil_level": "9"
+                }
+              }
+            }
+          },
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": [
+                "fossils:zygomaturus_fossil"
+              ]
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:item_used_on_block"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.fossils.zygomaturus.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "fossils:zygomaturus_fossil"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.fossils.zygomaturus.title"
+    }
+  },
+  "requirements": [
+    [
+      "finish_zygomaturus"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

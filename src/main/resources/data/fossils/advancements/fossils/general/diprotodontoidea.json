@@ -1,0 +1,24 @@
+{
+  "parent": "fossils:fossils/general/vombatiformes",
+  "criteria": {
+    "finish_diprotodontoidea": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.fossils.diprotodontoidea.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "fossils:advancement_line"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.fossils.diprotodontoidea.title"
+    }
+  },
+  "sends_telemetry_event": true
+}

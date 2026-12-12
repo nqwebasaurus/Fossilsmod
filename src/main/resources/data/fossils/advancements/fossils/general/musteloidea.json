@@ -1,0 +1,24 @@
+{
+  "parent": "fossils:fossils/general/caniformia",
+  "criteria": {
+    "finish_musteloidea": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.fossils.musteloidea.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "fossils:advancement_line"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.fossils.musteloidea.title"
+    }
+  },
+  "sends_telemetry_event": true
+}

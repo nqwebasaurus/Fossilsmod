@@ -310,6 +310,7 @@ public class FossilItems {
 	public static final RegistryObject<FossilItem> EOMORPHIPPUS = SKELETON_REGISTER.register("eomorphippus_fossil", () -> new FossilItem(FossilBlocks.EOMORPHIPPUS.get(), new Item.Properties().rarity(FossilRarities.FIVE_PIECE_FOSSIL)));
 	public static final RegistryObject<FossilItem> PRIOSPHENODON = SKELETON_REGISTER.register("priosphenodon_fossil", () -> new FossilItem(FossilBlocks.PRIOSPHENODON.get(), new Item.Properties().rarity(FossilRarities.FIVE_PIECE_FOSSIL)));
 	public static final RegistryObject<FossilItem> ALNASHETRI = SKELETON_REGISTER.register("alnashetri_fossil", () -> new FossilItem(FossilBlocks.ALNASHETRI.get(), new Item.Properties().rarity(FossilRarities.FIVE_PIECE_FOSSIL)));
+	public static final RegistryObject<FossilItem> ENHYDRA = SKELETON_REGISTER.register("enhydra_fossil", () -> new FossilItem(FossilBlocks.ENHYDRA.get(), new Item.Properties().rarity(FossilRarities.FIVE_PIECE_FOSSIL)));
 
 	//Ten
 	public static final RegistryObject<FossilItem> KENTROSAURUS = SKELETON_REGISTER.register("kentrosaurus_fossil", () -> new FossilItem(FossilBlocks.KENTROSAURUS.get(), new Item.Properties().rarity(FossilRarities.TEN_PIECE_FOSSIL)));
@@ -487,6 +488,9 @@ public class FossilItems {
 	public static final RegistryObject<FossilItem> ARDIPITHECUS = SKELETON_REGISTER.register("ardipithecus_fossil", () -> new FossilItem(FossilBlocks.ARDIPITHECUS.get(), new Item.Properties().rarity(FossilRarities.TEN_PIECE_FOSSIL)));
 	public static final RegistryObject<FossilItem> PARADOLICHOPITHECUS = SKELETON_REGISTER.register("paradolichopithecus_fossil", () -> new FossilItem(FossilBlocks.PARADOLICHOPITHECUS.get(), new Item.Properties().rarity(FossilRarities.TEN_PIECE_FOSSIL)));
 	public static final RegistryObject<FossilItem> BICENTENARIA = SKELETON_REGISTER.register("bicentenaria_fossil", () -> new FossilItem(FossilBlocks.BICENTENARIA.get(), new Item.Properties().rarity(FossilRarities.TEN_PIECE_FOSSIL)));
+	public static final RegistryObject<FossilItem> ZYGOMATURUS = SKELETON_REGISTER.register("zygomaturus_fossil", () -> new FossilItem(FossilBlocks.ZYGOMATURUS.get(), new Item.Properties().rarity(FossilRarities.TEN_PIECE_FOSSIL)));
+	public static final RegistryObject<FossilItem> RUSINGORYX = SKELETON_REGISTER.register("rusingoryx_fossil", () -> new FossilItem(FossilBlocks.RUSINGORYX.get(), new Item.Properties().rarity(FossilRarities.TEN_PIECE_FOSSIL)));
+	public static final RegistryObject<FossilItem> CELEBOCHOERUS = SKELETON_REGISTER.register("celebochoerus_fossil", () -> new FossilItem(FossilBlocks.CELEBOCHOERUS.get(), new Item.Properties().rarity(FossilRarities.TEN_PIECE_FOSSIL)));
 
 
 	//Fifteen

@@ -51,6 +51,8 @@ import fossils.fossils.client.blockentity.model.bobosaurus.BobosaurusFossilFrame
 import fossils.fossils.client.blockentity.model.bobosaurus.BobosaurusFossilModel;
 import fossils.fossils.client.blockentity.model.bunostegos.BunostegosFossilFrameModel;
 import fossils.fossils.client.blockentity.model.bunostegos.BunostegosFossilModel;
+import fossils.fossils.client.blockentity.model.celebochoerus.CelebochoerusFossilFrameModel;
+import fossils.fossils.client.blockentity.model.celebochoerus.CelebochoerusFossilModel;
 import fossils.fossils.client.blockentity.model.champsosaurus.ChampsosaurusFossilFrameModel;
 import fossils.fossils.client.blockentity.model.champsosaurus.ChampsosaurusFossilModel;
 import fossils.fossils.client.blockentity.model.chilesaurus.ChilesaurusFossilFrameModel;
@@ -299,6 +301,8 @@ import fossils.fossils.client.blockentity.model.rugarhynchos.RugarhynchosFossilF
 import fossils.fossils.client.blockentity.model.rugarhynchos.RugarhynchosFossilModel;
 import fossils.fossils.client.blockentity.model.ruhuhucerberus.RuhuhucerberusFossilFrameModel;
 import fossils.fossils.client.blockentity.model.ruhuhucerberus.RuhuhucerberusFossilModel;
+import fossils.fossils.client.blockentity.model.rusingoryx.RusingoryxFossilFrameModel;
+import fossils.fossils.client.blockentity.model.rusingoryx.RusingoryxFossilModel;
 import fossils.fossils.client.blockentity.model.scelidosaurus.ScelidosaurusFossilFrameModel;
 import fossils.fossils.client.blockentity.model.scelidosaurus.ScelidosaurusFossilModel;
 import fossils.fossils.client.blockentity.model.secodontosaurus.SecodontosaurusFossilFrameModel;
@@ -363,6 +367,8 @@ import fossils.fossils.client.blockentity.model.zanabazar.ZanabazarFossilFrameMo
 import fossils.fossils.client.blockentity.model.zanabazar.ZanabazarFossilModel;
 import fossils.fossils.client.blockentity.model.zhenyuanlong.ZhenyuanlongFossilFrameModel;
 import fossils.fossils.client.blockentity.model.zhenyuanlong.ZhenyuanlongFossilModel;
+import fossils.fossils.client.blockentity.model.zygomaturus.ZygomaturusFossilFrameModel;
+import fossils.fossils.client.blockentity.model.zygomaturus.ZygomaturusFossilModel;
 import fossils.fossils.common.block.FossilSkeletonTenPieceBlock;
 import fossils.fossils.common.entity.block.FossilSkeletonTenPieceBlockEntity;
 import net.minecraft.Util;
@@ -558,6 +564,9 @@ public class FossilSkeletonTenPieceRenderer implements BlockEntityRenderer<Fossi
         type.put(FossilSkeletonTenPieceBlock.Types.ARDIPITHECUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/ardipithecus/stage_0.png"));
         type.put(FossilSkeletonTenPieceBlock.Types.PARADOLICHOPITHECUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/paradolichopithecus/stage_0.png"));
         type.put(FossilSkeletonTenPieceBlock.Types.BICENTENARIA, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/bicentenaria/stage_0.png"));
+        type.put(FossilSkeletonTenPieceBlock.Types.ZYGOMATURUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/zygomaturus/stage_0.png"));
+        type.put(FossilSkeletonTenPieceBlock.Types.RUSINGORYX, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/rusingoryx/stage_0.png"));
+        type.put(FossilSkeletonTenPieceBlock.Types.CELEBOCHOERUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/celebochoerus/stage_0.png"));
 
     });
     public static final Map<FossilSkeletonTenPieceBlock.Type, ResourceLocation> FRAME_BY_TYPE = Util.make(Maps.newHashMap(), (type) -> {
@@ -736,6 +745,9 @@ public class FossilSkeletonTenPieceRenderer implements BlockEntityRenderer<Fossi
         type.put(FossilSkeletonTenPieceBlock.Types.ARDIPITHECUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/ardipithecus/frame.png"));
         type.put(FossilSkeletonTenPieceBlock.Types.PARADOLICHOPITHECUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/paradolichopithecus/frame.png"));
         type.put(FossilSkeletonTenPieceBlock.Types.BICENTENARIA, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/bicentenaria/frame.png"));
+        type.put(FossilSkeletonTenPieceBlock.Types.ZYGOMATURUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/zygomaturus/frame.png"));
+        type.put(FossilSkeletonTenPieceBlock.Types.RUSINGORYX, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/rusingoryx/frame.png"));
+        type.put(FossilSkeletonTenPieceBlock.Types.CELEBOCHOERUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/celebochoerus/frame.png"));
 
 
     });
@@ -917,6 +929,9 @@ public class FossilSkeletonTenPieceRenderer implements BlockEntityRenderer<Fossi
         builder.put(FossilSkeletonTenPieceBlock.Types.ARDIPITHECUS, new ArdipithecusFossilModel(p_173662_.bakeLayer(ClientEvents.ARDIPITHECUS)));
         builder.put(FossilSkeletonTenPieceBlock.Types.PARADOLICHOPITHECUS, new ParadolichopithecusFossilModel(p_173662_.bakeLayer(ClientEvents.PARADOLICHOPITHECUS)));
         builder.put(FossilSkeletonTenPieceBlock.Types.BICENTENARIA, new BicentenariaFossilModel(p_173662_.bakeLayer(ClientEvents.BICENTENARIA)));
+        builder.put(FossilSkeletonTenPieceBlock.Types.ZYGOMATURUS, new ZygomaturusFossilModel(p_173662_.bakeLayer(ClientEvents.ZYGOMATURUS)));
+        builder.put(FossilSkeletonTenPieceBlock.Types.RUSINGORYX, new RusingoryxFossilModel(p_173662_.bakeLayer(ClientEvents.RUSINGORYX)));
+        builder.put(FossilSkeletonTenPieceBlock.Types.CELEBOCHOERUS, new CelebochoerusFossilModel(p_173662_.bakeLayer(ClientEvents.CELEBOCHOERUS)));
         return builder.build();
     }
 
@@ -1097,6 +1112,9 @@ public class FossilSkeletonTenPieceRenderer implements BlockEntityRenderer<Fossi
         builder.put(FossilSkeletonTenPieceBlock.Types.ARDIPITHECUS, new ArdipithecusFossilFrameModel(p_173662_.bakeLayer(ClientEvents.ARDIPITHECUS_FRAME)));
         builder.put(FossilSkeletonTenPieceBlock.Types.PARADOLICHOPITHECUS, new ParadolichopithecusFossilFrameModel(p_173662_.bakeLayer(ClientEvents.PARADOLICHOPITHECUS_FRAME)));
         builder.put(FossilSkeletonTenPieceBlock.Types.BICENTENARIA, new BicentenariaFossilFrameModel(p_173662_.bakeLayer(ClientEvents.BICENTENARIA_FRAME)));
+        builder.put(FossilSkeletonTenPieceBlock.Types.ZYGOMATURUS, new ZygomaturusFossilFrameModel(p_173662_.bakeLayer(ClientEvents.ZYGOMATURUS_FRAME)));
+        builder.put(FossilSkeletonTenPieceBlock.Types.RUSINGORYX, new RusingoryxFossilFrameModel(p_173662_.bakeLayer(ClientEvents.RUSINGORYX_FRAME)));
+        builder.put(FossilSkeletonTenPieceBlock.Types.CELEBOCHOERUS, new CelebochoerusFossilFrameModel(p_173662_.bakeLayer(ClientEvents.CELEBOCHOERUS_FRAME)));
         return builder.build();
     }
 
@@ -1826,6 +1844,18 @@ public class FossilSkeletonTenPieceRenderer implements BlockEntityRenderer<Fossi
             float scale = 0.37F;
             pose.scale(-scale, -scale, scale);
             pose.translate(0F, 1.19F, 0F);
+        } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.ZYGOMATURUS) {
+            float scale = 0.57F;
+            pose.scale(-scale, -scale, scale);
+            pose.translate(0F, 0.27F, 0F);
+        } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.RUSINGORYX) {
+            float scale = 0.63F;
+            pose.scale(-scale, -scale, scale);
+            pose.translate(0F, 0.1F, 0F);
+        } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.CELEBOCHOERUS) {
+            float scale = 0.48F;
+            pose.scale(-scale, -scale, scale);
+            pose.translate(0F, 0.58F, 0F);
         } else {
             float scale = 1.0F;
             pose.scale(-scale, -scale, scale);
@@ -2188,6 +2218,12 @@ public class FossilSkeletonTenPieceRenderer implements BlockEntityRenderer<Fossi
             resourceLocation = new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/paradolichopithecus/stage_" + fossilLevel + ".png");
         } else if (type == FossilSkeletonTenPieceBlock.Types.BICENTENARIA) {
             resourceLocation = new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/bicentenaria/stage_" + fossilLevel + ".png");
+        } else if (type == FossilSkeletonTenPieceBlock.Types.ZYGOMATURUS) {
+            resourceLocation = new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/zygomaturus/stage_" + fossilLevel + ".png");
+        } else if (type == FossilSkeletonTenPieceBlock.Types.RUSINGORYX) {
+            resourceLocation = new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/rusingoryx/stage_" + fossilLevel + ".png");
+        } else if (type == FossilSkeletonTenPieceBlock.Types.CELEBOCHOERUS) {
+            resourceLocation = new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/celebochoerus/stage_" + fossilLevel + ".png");
         } else resourceLocation = SKIN_BY_TYPE.get(type);
         return RenderType.entityCutoutNoCullZOffset(resourceLocation);
     }
