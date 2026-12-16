@@ -809,9 +809,9 @@ public class FossilSkeletonFifteenPieceRenderer implements BlockEntityRenderer<F
             pose.scale(-scale, -scale, scale);
             pose.translate(0F, -0.5F, 0F);
         } else if (FossilSkeletonFifteenPieceBlock$type == FossilSkeletonFifteenPieceBlock.Types.DEINONYCHUS) {
-            float scale = 0.6F;
+            float scale = 0.47F;
             pose.scale(-scale, -scale, scale);
-            pose.translate(0F, 0.18F, 0F);
+            pose.translate(0F, 0.65F, 0F);
         } else if (FossilSkeletonFifteenPieceBlock$type == FossilSkeletonFifteenPieceBlock.Types.BRACHYTRACHELOPAN) {
             float scale = 1F;
             pose.scale(-scale, -scale, scale);
@@ -829,9 +829,9 @@ public class FossilSkeletonFifteenPieceRenderer implements BlockEntityRenderer<F
             pose.scale(-scale, -scale, scale);
             pose.translate(0F, -0.8F, 0F);
         } else if (FossilSkeletonFifteenPieceBlock$type == FossilSkeletonFifteenPieceBlock.Types.VELOCIRAPTOR) {
-            float scale = 0.46F;
+            float scale = 0.25F;
             pose.scale(-scale, -scale, scale);
-            pose.translate(0F, 0.7F, 0F);
+            pose.translate(0F, 2.5F, 0F);
         } else if (FossilSkeletonFifteenPieceBlock$type == FossilSkeletonFifteenPieceBlock.Types.KUBANOCHOERUS) {
             float scale = 0.89F;
             pose.scale(-scale, -scale, scale);

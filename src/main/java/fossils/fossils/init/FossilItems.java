@@ -491,6 +491,8 @@ public class FossilItems {
 	public static final RegistryObject<FossilItem> ZYGOMATURUS = SKELETON_REGISTER.register("zygomaturus_fossil", () -> new FossilItem(FossilBlocks.ZYGOMATURUS.get(), new Item.Properties().rarity(FossilRarities.TEN_PIECE_FOSSIL)));
 	public static final RegistryObject<FossilItem> RUSINGORYX = SKELETON_REGISTER.register("rusingoryx_fossil", () -> new FossilItem(FossilBlocks.RUSINGORYX.get(), new Item.Properties().rarity(FossilRarities.TEN_PIECE_FOSSIL)));
 	public static final RegistryObject<FossilItem> CELEBOCHOERUS = SKELETON_REGISTER.register("celebochoerus_fossil", () -> new FossilItem(FossilBlocks.CELEBOCHOERUS.get(), new Item.Properties().rarity(FossilRarities.TEN_PIECE_FOSSIL)));
+	public static final RegistryObject<FossilItem> CAUPEDACTYLUS = SKELETON_REGISTER.register("caupedactylus_fossil", () -> new FossilItem(FossilBlocks.CAUPEDACTYLUS.get(), new Item.Properties().rarity(FossilRarities.TEN_PIECE_FOSSIL)));
+	public static final RegistryObject<FossilItem> STAURIKOSAURUS = SKELETON_REGISTER.register("staurikosaurus_fossil", () -> new FossilItem(FossilBlocks.STAURIKOSAURUS.get(), new Item.Properties().rarity(FossilRarities.TEN_PIECE_FOSSIL)));
 
 
 	//Fifteen

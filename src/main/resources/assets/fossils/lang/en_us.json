@@ -481,6 +481,8 @@
 	"block.fossils.zygomaturus_fossil": "Zygomaturus Fossil",
 	"block.fossils.rusingoryx_fossil": "Rusingoryx Fossil",
 	"block.fossils.celebochoerus_fossil": "Celebochoerus Fossil",
+	"block.fossils.caupedactylus_fossil": "Caupedactylus Fossil",
+	"block.fossils.staurikosaurus_fossil": "Staurikosaurus Fossil",
 	"block.fossils.poposaurus_fossil": "Poposaurus Fossil",
 	"block.fossils.nigerpeton_fossil": "Nigerpeton Fossil",
 	"block.fossils.stahleckeria_fossil": "Stahleckeria Fossil",
@@ -2282,5 +2284,9 @@
 	"advancements.fossils.rusingoryx.title": "Antilope from Rusinga Island",
 	"advancements.fossils.rusingoryx.description": "Complete a Rusingoryx skeleton",
 	"advancements.fossils.celebochoerus.title": "Pig of Celebes",
-	"advancements.fossils.celebochoerus.description": "Complete a Celebochoerus skeleton"
+	"advancements.fossils.celebochoerus.description": "Complete a Celebochoerus skeleton",
+	"advancements.fossils.caupedactylus.title": "Caupe's Finger",
+	"advancements.fossils.caupedactylus.description": "Complete a Caupedactylus skeleton",
+	"advancements.fossils.staurikosaurus.title": "The Southern Cross Lizard",
+	"advancements.fossils.staurikosaurus.description": "Complete a Staurikosaurus skeleton"
 }

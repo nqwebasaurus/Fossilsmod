@@ -1556,6 +1556,22 @@ public class FossilSkeletonTenPieceBlock extends BaseEntityBlock implements Simp
 				stack.shrink(1);
 			}
 			return InteractionResult.sidedSuccess(world.isClientSide);
+		}  else if (item == FossilItems.CAUPEDACTYLUS.get() && state.getValue(FOSSIL_LEVEL) != 9 && type == Types.CAUPEDACTYLUS) {
+			fossilLevel = state.getValue(FOSSIL_LEVEL);
+			world.setBlockAndUpdate(pos, state.setValue(FOSSIL_LEVEL, fossilLevel + 1));
+			world.playSound(player, pos, SoundEvents.BONE_BLOCK_PLACE, SoundSource.BLOCKS);
+			if (!player.isCreative()) {
+				stack.shrink(1);
+			}
+			return InteractionResult.sidedSuccess(world.isClientSide);
+		}  else if (item == FossilItems.STAURIKOSAURUS.get() && state.getValue(FOSSIL_LEVEL) != 9 && type == Types.STAURIKOSAURUS) {
+			fossilLevel = state.getValue(FOSSIL_LEVEL);
+			world.setBlockAndUpdate(pos, state.setValue(FOSSIL_LEVEL, fossilLevel + 1));
+			world.playSound(player, pos, SoundEvents.BONE_BLOCK_PLACE, SoundSource.BLOCKS);
+			if (!player.isCreative()) {
+				stack.shrink(1);
+			}
+			return InteractionResult.sidedSuccess(world.isClientSide);
 		} else return super.use(state, world, pos, player, hand, hit);
 	}
 
@@ -1743,6 +1759,8 @@ public class FossilSkeletonTenPieceBlock extends BaseEntityBlock implements Simp
 		ZYGOMATURUS,
 		RUSINGORYX,
 		CELEBOCHOERUS,
+		CAUPEDACTYLUS,
+		STAURIKOSAURUS,
 		NASUTOCERATOPS;
 	}
 

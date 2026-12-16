@@ -542,9 +542,9 @@ public class FossilSkeletonTwentyPieceRenderer implements BlockEntityRenderer<Fo
         FossilSkeletonTwentyPieceBlock.Type FossilSkeletonTwentyPieceBlock$type = ((FossilSkeletonTwentyPieceBlock) p_112534_.getBlock()).getType();
         pose.translate(0.5F, 1.0F, 0.5F);
         if (FossilSkeletonTwentyPieceBlock$type == FossilSkeletonTwentyPieceBlock.Types.UTAHRAPTOR) {
-            float scale = 1F;
+            float scale = 0.67F;
             pose.scale(-scale, -scale, scale);
-            pose.translate(0F, -0.5F, 0F);
+            pose.translate(0F, -0F, 0F);
         } else if (FossilSkeletonTwentyPieceBlock$type == FossilSkeletonTwentyPieceBlock.Types.SHONISAURUS) {
             float scale = 1.24F;
             pose.scale(-scale, -scale, scale);

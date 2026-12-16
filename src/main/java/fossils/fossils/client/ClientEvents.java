@@ -153,6 +153,8 @@ import fossils.fossils.client.blockentity.model.carnotaurus.CarnotaurusFossilFra
 import fossils.fossils.client.blockentity.model.carnotaurus.CarnotaurusFossilModel;
 import fossils.fossils.client.blockentity.model.cartorhynchus.CartorhynchusFossilFrameModel;
 import fossils.fossils.client.blockentity.model.cartorhynchus.CartorhynchusFossilModel;
+import fossils.fossils.client.blockentity.model.caupedactylus.CaupedactylusFossilFrameModel;
+import fossils.fossils.client.blockentity.model.caupedactylus.CaupedactylusFossilModel;
 import fossils.fossils.client.blockentity.model.caviramus.CaviramusFossilFrameModel;
 import fossils.fossils.client.blockentity.model.caviramus.CaviramusFossilModel;
 import fossils.fossils.client.blockentity.model.celebochoerus.CelebochoerusFossilFrameModel;
@@ -857,6 +859,8 @@ import fossils.fossils.client.blockentity.model.stahleckeria.StahleckeriaFossilF
 import fossils.fossils.client.blockentity.model.stahleckeria.StahleckeriaFossilModel;
 import fossils.fossils.client.blockentity.model.stanocephalosaurus.StanocephalosaurusFossilFrameModel;
 import fossils.fossils.client.blockentity.model.stanocephalosaurus.StanocephalosaurusFossilModel;
+import fossils.fossils.client.blockentity.model.staurikosaurus.StaurikosaurusFossilFrameModel;
+import fossils.fossils.client.blockentity.model.staurikosaurus.StaurikosaurusFossilModel;
 import fossils.fossils.client.blockentity.model.stegosaurus.StegosaurusFossilFrameModel;
 import fossils.fossils.client.blockentity.model.stegosaurus.StegosaurusFossilModel;
 import fossils.fossils.client.blockentity.model.stegouros.StegourosFossilFrameModel;
@@ -1790,6 +1794,10 @@ public class ClientEvents {
     public static ModelLayerLocation RUSINGORYX_FRAME = new ModelLayerLocation(new ResourceLocation(FossilMod.MOD_ID, "rusingoryx_frame"), "rusingoryx_frame");
     public static ModelLayerLocation CELEBOCHOERUS = new ModelLayerLocation(new ResourceLocation(FossilMod.MOD_ID, "celebochoerus"), "celebochoerus");
     public static ModelLayerLocation CELEBOCHOERUS_FRAME = new ModelLayerLocation(new ResourceLocation(FossilMod.MOD_ID, "celebochoerus_frame"), "celebochoerus_frame");
+    public static ModelLayerLocation CAUPEDACTYLUS = new ModelLayerLocation(new ResourceLocation(FossilMod.MOD_ID, "caupedactylus"), "caupedactylus");
+    public static ModelLayerLocation CAUPEDACTYLUS_FRAME = new ModelLayerLocation(new ResourceLocation(FossilMod.MOD_ID, "caupedactylus_frame"), "caupedactylus_frame");
+    public static ModelLayerLocation STAURIKOSAURUS = new ModelLayerLocation(new ResourceLocation(FossilMod.MOD_ID, "staurikosaurus"), "staurikosaurus");
+    public static ModelLayerLocation STAURIKOSAURUS_FRAME = new ModelLayerLocation(new ResourceLocation(FossilMod.MOD_ID, "staurikosaurus_frame"), "staurikosaurus_frame");
 	public static ModelLayerLocation PLACERIAS = new ModelLayerLocation(new ResourceLocation(FossilMod.MOD_ID, "placerias"), "placerias");
 	public static ModelLayerLocation PLACERIAS_FRAME = new ModelLayerLocation(new ResourceLocation(FossilMod.MOD_ID, "placerias_frame"), "placerias_frame");
 	public static ModelLayerLocation ENDOTHIODONBATHYSTOMA = new ModelLayerLocation(new ResourceLocation(FossilMod.MOD_ID, "endothiodonbathystoma"), "endothiodonbathystoma");
@@ -2950,6 +2958,10 @@ public class ClientEvents {
         event.registerLayerDefinition(RUSINGORYX_FRAME, RusingoryxFossilFrameModel::createBodyLayer);
         event.registerLayerDefinition(CELEBOCHOERUS, CelebochoerusFossilModel::createBodyLayer);
         event.registerLayerDefinition(CELEBOCHOERUS_FRAME, CelebochoerusFossilFrameModel::createBodyLayer);
+        event.registerLayerDefinition(CAUPEDACTYLUS, CaupedactylusFossilModel::createBodyLayer);
+        event.registerLayerDefinition(CAUPEDACTYLUS_FRAME, CaupedactylusFossilFrameModel::createBodyLayer);
+        event.registerLayerDefinition(STAURIKOSAURUS, StaurikosaurusFossilModel::createBodyLayer);
+        event.registerLayerDefinition(STAURIKOSAURUS_FRAME, StaurikosaurusFossilFrameModel::createBodyLayer);
 		event.registerLayerDefinition(LUFENGOSAURUS, LufengosaurusFossilModel::createBodyLayer);
 		event.registerLayerDefinition(LUFENGOSAURUS_FRAME, LufengosaurusFossilFrameModel::createBodyLayer);
 		event.registerLayerDefinition(PLACERIAS, PlaceriasFossilModel::createBodyLayer);

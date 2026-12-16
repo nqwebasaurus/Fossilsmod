@@ -51,6 +51,8 @@ import fossils.fossils.client.blockentity.model.bobosaurus.BobosaurusFossilFrame
 import fossils.fossils.client.blockentity.model.bobosaurus.BobosaurusFossilModel;
 import fossils.fossils.client.blockentity.model.bunostegos.BunostegosFossilFrameModel;
 import fossils.fossils.client.blockentity.model.bunostegos.BunostegosFossilModel;
+import fossils.fossils.client.blockentity.model.caupedactylus.CaupedactylusFossilFrameModel;
+import fossils.fossils.client.blockentity.model.caupedactylus.CaupedactylusFossilModel;
 import fossils.fossils.client.blockentity.model.celebochoerus.CelebochoerusFossilFrameModel;
 import fossils.fossils.client.blockentity.model.celebochoerus.CelebochoerusFossilModel;
 import fossils.fossils.client.blockentity.model.champsosaurus.ChampsosaurusFossilFrameModel;
@@ -327,6 +329,8 @@ import fossils.fossils.client.blockentity.model.stahleckeria.StahleckeriaFossilF
 import fossils.fossils.client.blockentity.model.stahleckeria.StahleckeriaFossilModel;
 import fossils.fossils.client.blockentity.model.stanocephalosaurus.StanocephalosaurusFossilFrameModel;
 import fossils.fossils.client.blockentity.model.stanocephalosaurus.StanocephalosaurusFossilModel;
+import fossils.fossils.client.blockentity.model.staurikosaurus.StaurikosaurusFossilFrameModel;
+import fossils.fossils.client.blockentity.model.staurikosaurus.StaurikosaurusFossilModel;
 import fossils.fossils.client.blockentity.model.struthiomimus.StruthiomimusFossilFrameModel;
 import fossils.fossils.client.blockentity.model.struthiomimus.StruthiomimusFossilModel;
 import fossils.fossils.client.blockentity.model.synthetoceras.SynthetocerasFossilFrameModel;
@@ -567,6 +571,8 @@ public class FossilSkeletonTenPieceRenderer implements BlockEntityRenderer<Fossi
         type.put(FossilSkeletonTenPieceBlock.Types.ZYGOMATURUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/zygomaturus/stage_0.png"));
         type.put(FossilSkeletonTenPieceBlock.Types.RUSINGORYX, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/rusingoryx/stage_0.png"));
         type.put(FossilSkeletonTenPieceBlock.Types.CELEBOCHOERUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/celebochoerus/stage_0.png"));
+        type.put(FossilSkeletonTenPieceBlock.Types.CAUPEDACTYLUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/caupedactylus/stage_0.png"));
+        type.put(FossilSkeletonTenPieceBlock.Types.STAURIKOSAURUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/staurikosaurus/stage_0.png"));
 
     });
     public static final Map<FossilSkeletonTenPieceBlock.Type, ResourceLocation> FRAME_BY_TYPE = Util.make(Maps.newHashMap(), (type) -> {
@@ -748,6 +754,8 @@ public class FossilSkeletonTenPieceRenderer implements BlockEntityRenderer<Fossi
         type.put(FossilSkeletonTenPieceBlock.Types.ZYGOMATURUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/zygomaturus/frame.png"));
         type.put(FossilSkeletonTenPieceBlock.Types.RUSINGORYX, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/rusingoryx/frame.png"));
         type.put(FossilSkeletonTenPieceBlock.Types.CELEBOCHOERUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/celebochoerus/frame.png"));
+        type.put(FossilSkeletonTenPieceBlock.Types.CAUPEDACTYLUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/caupedactylus/frame.png"));
+        type.put(FossilSkeletonTenPieceBlock.Types.STAURIKOSAURUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/staurikosaurus/frame.png"));
 
 
     });
@@ -932,6 +940,8 @@ public class FossilSkeletonTenPieceRenderer implements BlockEntityRenderer<Fossi
         builder.put(FossilSkeletonTenPieceBlock.Types.ZYGOMATURUS, new ZygomaturusFossilModel(p_173662_.bakeLayer(ClientEvents.ZYGOMATURUS)));
         builder.put(FossilSkeletonTenPieceBlock.Types.RUSINGORYX, new RusingoryxFossilModel(p_173662_.bakeLayer(ClientEvents.RUSINGORYX)));
         builder.put(FossilSkeletonTenPieceBlock.Types.CELEBOCHOERUS, new CelebochoerusFossilModel(p_173662_.bakeLayer(ClientEvents.CELEBOCHOERUS)));
+        builder.put(FossilSkeletonTenPieceBlock.Types.CAUPEDACTYLUS, new CaupedactylusFossilModel(p_173662_.bakeLayer(ClientEvents.CAUPEDACTYLUS)));
+        builder.put(FossilSkeletonTenPieceBlock.Types.STAURIKOSAURUS, new StaurikosaurusFossilModel(p_173662_.bakeLayer(ClientEvents.STAURIKOSAURUS)));
         return builder.build();
     }
 
@@ -1115,6 +1125,8 @@ public class FossilSkeletonTenPieceRenderer implements BlockEntityRenderer<Fossi
         builder.put(FossilSkeletonTenPieceBlock.Types.ZYGOMATURUS, new ZygomaturusFossilFrameModel(p_173662_.bakeLayer(ClientEvents.ZYGOMATURUS_FRAME)));
         builder.put(FossilSkeletonTenPieceBlock.Types.RUSINGORYX, new RusingoryxFossilFrameModel(p_173662_.bakeLayer(ClientEvents.RUSINGORYX_FRAME)));
         builder.put(FossilSkeletonTenPieceBlock.Types.CELEBOCHOERUS, new CelebochoerusFossilFrameModel(p_173662_.bakeLayer(ClientEvents.CELEBOCHOERUS_FRAME)));
+        builder.put(FossilSkeletonTenPieceBlock.Types.CAUPEDACTYLUS, new CaupedactylusFossilFrameModel(p_173662_.bakeLayer(ClientEvents.CAUPEDACTYLUS_FRAME)));
+        builder.put(FossilSkeletonTenPieceBlock.Types.STAURIKOSAURUS, new StaurikosaurusFossilFrameModel(p_173662_.bakeLayer(ClientEvents.STAURIKOSAURUS_FRAME)));
         return builder.build();
     }
 
@@ -1389,9 +1401,9 @@ public class FossilSkeletonTenPieceRenderer implements BlockEntityRenderer<Fossi
             pose.scale(-scale, -scale, scale);
             pose.translate(0F, -0.09F, 0F);
         } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.DAURLONG) {
-            float scale = 0.4F;
+            float scale = 0.2F;
             pose.scale(-scale, -scale, scale);
-            pose.translate(0F, 1F, 0F);
+            pose.translate(0F, 3.51F, 0F);
         } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.PROCERATOSAURUS) {
             float scale = 0.32F;
             pose.scale(-scale, -scale, scale);
@@ -1409,9 +1421,9 @@ public class FossilSkeletonTenPieceRenderer implements BlockEntityRenderer<Fossi
             pose.scale(-scale, -scale, scale);
             pose.translate(0F, -0.48F, 0F);
         } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.FALCARIUS) {
-            float scale = 1F;
+            float scale = 0.38F;
             pose.scale(-scale, -scale, scale);
-            pose.translate(0F, -0.48F, 0F);
+            pose.translate(0F, 1.145F, 0F);
         } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.EUROPELTA) {
             float scale = 1F;
             pose.scale(-scale, -scale, scale);
@@ -1533,9 +1545,9 @@ public class FossilSkeletonTenPieceRenderer implements BlockEntityRenderer<Fossi
             pose.scale(-scale, -scale, scale);
             pose.translate(0F, -0.5F, 0F);
         } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.ZHENYUANLONG) {
-            float scale = 0.42F;
+            float scale = 0.19F;
             pose.scale(-scale, -scale, scale);
-            pose.translate(0F, 0.86F, 0F);
+            pose.translate(0F, 3.8F, 0F);
         } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.EUSTREPTOSPONDYLUS) {
             float scale = 0.64F;
             pose.scale(-scale, -scale, scale);
@@ -1856,6 +1868,14 @@ public class FossilSkeletonTenPieceRenderer implements BlockEntityRenderer<Fossi
             float scale = 0.48F;
             pose.scale(-scale, -scale, scale);
             pose.translate(0F, 0.58F, 0F);
+        } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.CAUPEDACTYLUS) {
+            float scale = 0.37F;
+            pose.scale(-scale, -scale, scale);
+            pose.translate(0F, 0.58F, 0F);
+        } else if (FossilSkeletonTenPieceBlock$type == FossilSkeletonTenPieceBlock.Types.STAURIKOSAURUS) {
+            float scale = 0.29F;
+            pose.scale(-scale, -scale, scale);
+            pose.translate(0F, 1.95F, 0F);
         } else {
             float scale = 1.0F;
             pose.scale(-scale, -scale, scale);
@@ -2224,6 +2244,10 @@ public class FossilSkeletonTenPieceRenderer implements BlockEntityRenderer<Fossi
             resourceLocation = new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/rusingoryx/stage_" + fossilLevel + ".png");
         } else if (type == FossilSkeletonTenPieceBlock.Types.CELEBOCHOERUS) {
             resourceLocation = new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/celebochoerus/stage_" + fossilLevel + ".png");
+        } else if (type == FossilSkeletonTenPieceBlock.Types.CAUPEDACTYLUS) {
+            resourceLocation = new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/caupedactylus/stage_" + fossilLevel + ".png");
+        } else if (type == FossilSkeletonTenPieceBlock.Types.STAURIKOSAURUS) {
+            resourceLocation = new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/staurikosaurus/stage_" + fossilLevel + ".png");
         } else resourceLocation = SKIN_BY_TYPE.get(type);
         return RenderType.entityCutoutNoCullZOffset(resourceLocation);
     }

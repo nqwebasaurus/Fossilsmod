@@ -10,174 +10,295 @@ import net.minecraft.client.model.geom.builders.*;
 @SuppressWarnings("unused")
 public class DeinonychusFossilFrameModel extends SkullModelBase {
 	private final ModelPart fossil;
-	private final ModelPart Deinonychus;
-	private final ModelPart hips;
-	private final ModelPart tail1;
-	private final ModelPart tail2;
-	private final ModelPart tail3;
-	private final ModelPart tail4;
+	private final ModelPart root;
+	private final ModelPart Hips;
+	private final ModelPart Bodymiddle;
 	private final ModelPart body;
-	private final ModelPart chest;
-	private final ModelPart leftArm1;
-	private final ModelPart leftArm2;
-	private final ModelPart leftHand;
-	private final ModelPart leftFinger;
-	private final ModelPart rightArm1;
-	private final ModelPart rightArm2;
-	private final ModelPart rightHand;
-	private final ModelPart rightFinger;
-	private final ModelPart neck1;
+	private final ModelPart body2;
+	private final ModelPart Bodyfront;
+	private final ModelPart Neckbase;
+	private final ModelPart neck;
+	private final ModelPart Neckmiddle;
 	private final ModelPart neck2;
-	private final ModelPart neck3;
-	private final ModelPart head;
-	private final ModelPart jaw;
-	private final ModelPart leftLeg1;
-	private final ModelPart leftLeg2;
-	private final ModelPart leftLeg3;
-	private final ModelPart leftFoot;
-	private final ModelPart leftSickleClaw;
-	private final ModelPart leftToes;
-	private final ModelPart rightLeg1;
-	private final ModelPart rightLeg2;
-	private final ModelPart rightLeg3;
-	private final ModelPart rightFoot;
-	private final ModelPart rightSickleClaw;
-	private final ModelPart rightToes;
+	private final ModelPart neck5;
+	private final ModelPart neck6;
+	private final ModelPart Head;
+	private final ModelPart Lowerjawbase;
+	private final ModelPart leftFace;
+	private final ModelPart rightFace;
+	private final ModelPart Rightupperarm;
+	private final ModelPart Rightlowerarm;
+	private final ModelPart Righthand;
+	private final ModelPart Leftupperarm;
+	private final ModelPart Leftlowerarm;
+	private final ModelPart Lefthand;
+	private final ModelPart bone;
+	private final ModelPart bone4;
+	private final ModelPart Tailbase;
+	private final ModelPart tail2;
+	private final ModelPart Tailmiddlebase;
+	private final ModelPart tail;
+	private final ModelPart Tailmiddleend;
+	private final ModelPart Tailend;
+	private final ModelPart Tailend2;
+	private final ModelPart Tailend3;
+	private final ModelPart Tailend4;
+	private final ModelPart Tailend5;
+	private final ModelPart Tailend6;
+	private final ModelPart Tailend7;
+	private final ModelPart Rightthigh;
+	private final ModelPart Rightshin;
+	private final ModelPart Rightankle;
+	private final ModelPart Rightfoot;
+	private final ModelPart Rightfoot2;
+	private final ModelPart Rightfoot3;
+	private final ModelPart Rightfoot4;
+	private final ModelPart Rightfoot5;
+	private final ModelPart Leftthigh;
+	private final ModelPart Leftshin;
+	private final ModelPart Leftankle;
+	private final ModelPart Leftfoot;
+	private final ModelPart Leftfoot2;
+	private final ModelPart Leftfoot3;
+	private final ModelPart Leftfoot4;
+	private final ModelPart Leftfoot5;
+	private final ModelPart bone2;
+	private final ModelPart bone3;
 
 	public DeinonychusFossilFrameModel(ModelPart root) {
 		this.fossil = root.getChild("fossil");
-		this.Deinonychus = this.fossil.getChild("Deinonychus");
-		this.hips = this.Deinonychus.getChild("hips");
-		this.tail1 = this.hips.getChild("tail1");
-		this.tail2 = this.tail1.getChild("tail2");
-		this.tail3 = this.tail2.getChild("tail3");
-		this.tail4 = this.tail3.getChild("tail4");
-		this.body = this.hips.getChild("body");
-		this.chest = this.body.getChild("chest");
-		this.leftArm1 = this.chest.getChild("leftArm1");
-		this.leftArm2 = this.leftArm1.getChild("leftArm2");
-		this.leftHand = this.leftArm2.getChild("leftHand");
-		this.leftFinger = this.leftHand.getChild("leftFinger");
-		this.rightArm1 = this.chest.getChild("rightArm1");
-		this.rightArm2 = this.rightArm1.getChild("rightArm2");
-		this.rightHand = this.rightArm2.getChild("rightHand");
-		this.rightFinger = this.rightHand.getChild("rightFinger");
-		this.neck1 = this.chest.getChild("neck1");
-		this.neck2 = this.neck1.getChild("neck2");
-		this.neck3 = this.neck2.getChild("neck3");
-		this.head = this.neck3.getChild("head");
-		this.jaw = this.head.getChild("jaw");
-		this.leftLeg1 = this.Deinonychus.getChild("leftLeg1");
-		this.leftLeg2 = this.leftLeg1.getChild("leftLeg2");
-		this.leftLeg3 = this.leftLeg2.getChild("leftLeg3");
-		this.leftFoot = this.leftLeg3.getChild("leftFoot");
-		this.leftSickleClaw = this.leftFoot.getChild("leftSickleClaw");
-		this.leftToes = this.leftFoot.getChild("leftToes");
-		this.rightLeg1 = this.Deinonychus.getChild("rightLeg1");
-		this.rightLeg2 = this.rightLeg1.getChild("rightLeg2");
-		this.rightLeg3 = this.rightLeg2.getChild("rightLeg3");
-		this.rightFoot = this.rightLeg3.getChild("rightFoot");
-		this.rightSickleClaw = this.rightFoot.getChild("rightSickleClaw");
-		this.rightToes = this.rightFoot.getChild("rightToes");
+		this.root = this.fossil.getChild("root");
+		this.Hips = this.root.getChild("Hips");
+		this.Bodymiddle = this.Hips.getChild("Bodymiddle");
+		this.body = this.Bodymiddle.getChild("body");
+		this.body2 = this.body.getChild("body2");
+		this.Bodyfront = this.body2.getChild("Bodyfront");
+		this.Neckbase = this.Bodyfront.getChild("Neckbase");
+		this.neck = this.Neckbase.getChild("neck");
+		this.Neckmiddle = this.neck.getChild("Neckmiddle");
+		this.neck2 = this.Neckmiddle.getChild("neck2");
+		this.neck5 = this.neck2.getChild("neck5");
+		this.neck6 = this.neck5.getChild("neck6");
+		this.Head = this.neck6.getChild("Head");
+		this.Lowerjawbase = this.Head.getChild("Lowerjawbase");
+		this.leftFace = this.Head.getChild("leftFace");
+		this.rightFace = this.Head.getChild("rightFace");
+		this.Rightupperarm = this.Bodyfront.getChild("Rightupperarm");
+		this.Rightlowerarm = this.Rightupperarm.getChild("Rightlowerarm");
+		this.Righthand = this.Rightlowerarm.getChild("Righthand");
+		this.Leftupperarm = this.Bodyfront.getChild("Leftupperarm");
+		this.Leftlowerarm = this.Leftupperarm.getChild("Leftlowerarm");
+		this.Lefthand = this.Leftlowerarm.getChild("Lefthand");
+		this.bone = this.Bodyfront.getChild("bone");
+		this.bone4 = this.Bodyfront.getChild("bone4");
+		this.Tailbase = this.Hips.getChild("Tailbase");
+		this.tail2 = this.Tailbase.getChild("tail2");
+		this.Tailmiddlebase = this.tail2.getChild("Tailmiddlebase");
+		this.tail = this.Tailmiddlebase.getChild("tail");
+		this.Tailmiddleend = this.tail.getChild("Tailmiddleend");
+		this.Tailend = this.Tailmiddleend.getChild("Tailend");
+		this.Tailend2 = this.Tailend.getChild("Tailend2");
+		this.Tailend3 = this.Tailend2.getChild("Tailend3");
+		this.Tailend4 = this.Tailend3.getChild("Tailend4");
+		this.Tailend5 = this.Tailend4.getChild("Tailend5");
+		this.Tailend6 = this.Tailend5.getChild("Tailend6");
+		this.Tailend7 = this.Tailend6.getChild("Tailend7");
+		this.Rightthigh = this.Hips.getChild("Rightthigh");
+		this.Rightshin = this.Rightthigh.getChild("Rightshin");
+		this.Rightankle = this.Rightshin.getChild("Rightankle");
+		this.Rightfoot = this.Rightankle.getChild("Rightfoot");
+		this.Rightfoot2 = this.Rightfoot.getChild("Rightfoot2");
+		this.Rightfoot3 = this.Rightankle.getChild("Rightfoot3");
+		this.Rightfoot4 = this.Rightfoot3.getChild("Rightfoot4");
+		this.Rightfoot5 = this.Rightfoot4.getChild("Rightfoot5");
+		this.Leftthigh = this.Hips.getChild("Leftthigh");
+		this.Leftshin = this.Leftthigh.getChild("Leftshin");
+		this.Leftankle = this.Leftshin.getChild("Leftankle");
+		this.Leftfoot = this.Leftankle.getChild("Leftfoot");
+		this.Leftfoot2 = this.Leftfoot.getChild("Leftfoot2");
+		this.Leftfoot3 = this.Leftankle.getChild("Leftfoot3");
+		this.Leftfoot4 = this.Leftfoot3.getChild("Leftfoot4");
+		this.Leftfoot5 = this.Leftfoot4.getChild("Leftfoot5");
+		this.bone2 = this.Hips.getChild("bone2");
+		this.bone3 = this.Hips.getChild("bone3");
 	}
 
 	public static LayerDefinition createBodyLayer() {
 		MeshDefinition meshdefinition = new MeshDefinition();
 		PartDefinition partdefinition = meshdefinition.getRoot();
 
-		PartDefinition fossil = partdefinition.addOrReplaceChild("fossil", CubeListBuilder.create(), PartPose.offset(0.0F, 24.0F, 0.0F));
+		PartDefinition fossil = partdefinition.addOrReplaceChild("fossil", CubeListBuilder.create().texOffs(2, 1).addBox(-0.45F, -30.0F, 1.5F, 1.0F, 32.0F, 1.0F, new CubeDeformation(-0.16F))
+				.texOffs(2, 1).addBox(0.1F, -34.6F, -15.5F, 1.0F, 37.0F, 1.0F, new CubeDeformation(-0.16F)), PartPose.offset(0.0F, 22.9F, 0.0F));
 
-		PartDefinition cube_r1 = fossil.addOrReplaceChild("cube_r1", CubeListBuilder.create().texOffs(1, 1).addBox(-0.1F, -3.0F, -0.5F, 1.0F, 20.0F, 1.0F, new CubeDeformation(-0.21F)), PartPose.offsetAndRotation(0.0F, -16.6F, -16.0F, 0.0F, -0.1047F, 0.0F));
+		PartDefinition cube_r1 = fossil.addOrReplaceChild("cube_r1", CubeListBuilder.create().texOffs(2, 1).addBox(-0.9F, -3.0F, -0.5F, 1.0F, 7.0F, 1.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.1F, -31.0F, -15.0F, 0.0F, 0.0F, -1.6581F));
 
-		PartDefinition cube_r2 = fossil.addOrReplaceChild("cube_r2", CubeListBuilder.create().texOffs(1, 1).addBox(0.2F, -3.0F, -0.5F, 1.0F, 7.0F, 1.0F, new CubeDeformation(-0.21F)), PartPose.offsetAndRotation(0.0F, -16.6F, -16.0F, 0.1047F, 0.0F, -1.5708F));
+		PartDefinition cube_r2 = fossil.addOrReplaceChild("cube_r2", CubeListBuilder.create().texOffs(2, 1).addBox(8.2F, -3.0F, -0.5F, 1.0F, 6.0F, 1.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.1F, -21.0F, 2.0F, 0.0F, 0.0F, -1.5708F));
 
-		PartDefinition cube_r3 = fossil.addOrReplaceChild("cube_r3", CubeListBuilder.create().texOffs(1, 1).addBox(0.85F, -2.0F, -0.5F, 1.0F, 4.0F, 1.0F, new CubeDeformation(-0.21F)), PartPose.offsetAndRotation(0.0F, -17.35F, -5.3F, -0.0349F, 0.0F, -1.5708F));
+		PartDefinition root = fossil.addOrReplaceChild("root", CubeListBuilder.create(), PartPose.offset(0.0F, -25.1F, 12.0F));
 
-		PartDefinition cube_r4 = fossil.addOrReplaceChild("cube_r4", CubeListBuilder.create().texOffs(1, 1).addBox(-0.5F, -1.65F, -0.5F, 1.0F, 19.0F, 1.0F, new CubeDeformation(-0.21F)), PartPose.offsetAndRotation(0.0F, -17.35F, -5.3F, 0.0F, 0.0349F, 0.0F));
+		PartDefinition Hips = root.addOrReplaceChild("Hips", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, -4.9585F, -8.7531F, -0.3081F, 0.0F, 0.0F));
 
-		PartDefinition Deinonychus = fossil.addOrReplaceChild("Deinonychus", CubeListBuilder.create(), PartPose.offset(0.0F, -19.0F, -6.25F));
+		PartDefinition cube_r3 = Hips.addOrReplaceChild("cube_r3", CubeListBuilder.create().texOffs(5, 27).addBox(-0.5F, -0.5F, 6.65F, 1.0F, 1.0F, 1.0F, new CubeDeformation(-0.15F))
+				.texOffs(0, 21).addBox(-0.5F, -0.5F, -0.05F, 1.0F, 1.0F, 7.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.05F, 0.3888F, -4.2128F, -0.0175F, -0.0087F, 0.0002F));
 
-		PartDefinition hips = Deinonychus.addOrReplaceChild("hips", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, -0.1745F, 0.0F, 0.0F));
+		PartDefinition Bodymiddle = Hips.addOrReplaceChild("Bodymiddle", CubeListBuilder.create(), PartPose.offsetAndRotation(-0.01F, -0.3678F, -3.6167F, -0.0288F, -0.1308F, 0.0038F));
 
-		PartDefinition cube_r5 = hips.addOrReplaceChild("cube_r5", CubeListBuilder.create().texOffs(31, 13).addBox(-0.5F, 0.7F, -0.2F, 1.0F, 1.0F, 6.0F, new CubeDeformation(-0.2F)), PartPose.offsetAndRotation(0.0F, -1.1F, -1.35F, 0.0524F, 0.0F, 0.0F));
+		PartDefinition cube_r4 = Bodymiddle.addOrReplaceChild("cube_r4", CubeListBuilder.create().texOffs(50, 77).addBox(-0.49F, -1.675F, 4.6F, 1.0F, 1.0F, 1.0F, new CubeDeformation(-0.15F))
+				.texOffs(48, 75).addBox(-0.49F, -1.675F, 1.9F, 1.0F, 1.0F, 3.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.0F, 2.1892F, -5.8242F, 0.0436F, 0.0F, 0.0F));
 
-		PartDefinition tail1 = hips.addOrReplaceChild("tail1", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, -1.0F, 3.5F, 0.176F, -0.1289F, -0.0229F));
+		PartDefinition body = Bodymiddle.addOrReplaceChild("body", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 0.0392F, -3.4242F, -0.0524F, 0.0436F, -0.0023F));
 
-		PartDefinition cube_r6 = tail1.addOrReplaceChild("cube_r6", CubeListBuilder.create().texOffs(-1, -1).addBox(-0.5F, 0.2F, 0.4F, 1.0F, 1.0F, 7.0F, new CubeDeformation(-0.2F)), PartPose.offsetAndRotation(0.0F, 0.1191F, -0.1029F, 0.0175F, 0.0F, 0.0F));
+		PartDefinition cube_r5 = body.addOrReplaceChild("cube_r5", CubeListBuilder.create().texOffs(62, 34).addBox(-0.49F, -1.65F, -1.725F, 1.0F, 1.0F, 4.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.0F, 2.15F, -2.4F, 0.0436F, 0.0F, 0.0F));
 
-		PartDefinition tail2 = tail1.addOrReplaceChild("tail2", CubeListBuilder.create().texOffs(-2, 17).addBox(-0.5F, 0.4916F, -0.3257F, 1.0F, 1.0F, 14.0F, new CubeDeformation(-0.2F)), PartPose.offsetAndRotation(0.0F, -0.4309F, 6.8971F, 0.1942F, -0.1726F, -0.0261F));
+		PartDefinition body2 = body.addOrReplaceChild("body2", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 0.1981F, -3.9083F, 0.0526F, 0.0871F, 0.0046F));
 
-		PartDefinition tail3 = tail2.addOrReplaceChild("tail3", CubeListBuilder.create().texOffs(20, 0).addBox(-0.5F, 0.1605F, 0.1122F, 1.0F, 1.0F, 12.0F, new CubeDeformation(-0.2F)), PartPose.offsetAndRotation(0.0F, 0.3416F, 12.9743F, 0.096F, 0.0F, 0.0F));
+		PartDefinition cube_r6 = body2.addOrReplaceChild("cube_r6", CubeListBuilder.create().texOffs(55, 0).addBox(-0.49F, -1.7F, -1.5F, 1.0F, 1.0F, 4.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.0F, 2.15F, -2.4F, 0.0436F, 0.0F, 0.0F));
 
-		PartDefinition tail4 = tail3.addOrReplaceChild("tail4", CubeListBuilder.create().texOffs(0, 0).addBox(-0.5F, 0.4286F, -0.3954F, 1.0F, 1.0F, 17.0F, new CubeDeformation(-0.2F)), PartPose.offsetAndRotation(0.0F, -0.1895F, 12.0122F, -0.2545F, -0.1291F, 0.0217F));
+		PartDefinition Bodyfront = body2.addOrReplaceChild("Bodyfront", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 0.0679F, -4.0053F, 0.2553F, 0.0422F, 0.011F));
 
-		PartDefinition body = hips.addOrReplaceChild("body", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, -0.75F, -1.25F, 0.0437F, -0.0436F, -0.0019F));
+		PartDefinition cube_r7 = Bodyfront.addOrReplaceChild("cube_r7", CubeListBuilder.create().texOffs(54, 26).addBox(-0.49F, 0.05F, -0.7F, 1.0F, 1.0F, 1.0F, new CubeDeformation(-0.153F))
+				.texOffs(51, 23).addBox(-0.49F, 0.05F, -5.1F, 1.0F, 1.0F, 5.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.0F, 0.4128F, -0.1452F, 0.0524F, 0.0F, 0.0F));
 
-		PartDefinition cube_r7 = body.addOrReplaceChild("cube_r7", CubeListBuilder.create().texOffs(0, 26).addBox(-0.5F, 0.6286F, 0.2735F, 1.0F, 1.0F, 4.0F, new CubeDeformation(-0.2F)), PartPose.offsetAndRotation(0.0F, -0.45F, -4.0F, -0.0349F, 0.0F, 0.0F));
+		PartDefinition Neckbase = Bodyfront.addOrReplaceChild("Neckbase", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 0.3433F, -5.038F, 0.2276F, 0.0F, 0.0F));
 
-		PartDefinition cube_r8 = body.addOrReplaceChild("cube_r8", CubeListBuilder.create().texOffs(45, 11).addBox(-0.5F, 0.75F, -0.3F, 1.0F, 1.0F, 4.0F, new CubeDeformation(-0.2F)), PartPose.offsetAndRotation(0.0F, -0.05F, -7.0F, 0.1396F, 0.0F, 0.0F));
+		PartDefinition cube_r8 = Neckbase.addOrReplaceChild("cube_r8", CubeListBuilder.create().texOffs(90, 82).addBox(-0.49F, -0.2987F, 3.3118F, 1.0F, 1.0F, 2.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.0F, -0.2314F, -5.2422F, -0.1745F, 0.0F, 0.0F));
 
-		PartDefinition chest = body.addOrReplaceChild("chest", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 0.35F, -6.9F, 0.3494F, -0.041F, -0.0149F));
+		PartDefinition neck = Neckbase.addOrReplaceChild("neck", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 0.1067F, -1.8084F, -0.7418F, 0.0F, 0.0F));
 
-		PartDefinition cube_r9 = chest.addOrReplaceChild("cube_r9", CubeListBuilder.create().texOffs(20, 6).addBox(-0.5F, -0.2F, 0.0F, 1.0F, 1.0F, 4.0F, new CubeDeformation(-0.2F)), PartPose.offsetAndRotation(0.0F, 0.4339F, -3.9914F, -0.0349F, 0.0F, 0.0F));
+		PartDefinition cube_r9 = neck.addOrReplaceChild("cube_r9", CubeListBuilder.create().texOffs(61, 53).addBox(-0.5F, -0.85F, -0.15F, 1.0F, 1.0F, 1.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.0196F, 0.7589F, -0.2328F, 0.1134F, -0.0175F, 0.0003F));
 
-		PartDefinition leftArm1 = chest.addOrReplaceChild("leftArm1", CubeListBuilder.create(), PartPose.offsetAndRotation(3.0474F, 2.7395F, -2.4157F, 0.9188F, 0.1396F, -0.3903F));
+		PartDefinition cube_r10 = neck.addOrReplaceChild("cube_r10", CubeListBuilder.create().texOffs(58, 50).addBox(-0.5F, -0.5F, -0.1F, 1.0F, 1.0F, 4.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.085F, 0.3435F, -3.9755F, -0.0175F, -0.0175F, 0.0003F));
 
-		PartDefinition leftArm2 = leftArm1.addOrReplaceChild("leftArm2", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0941F, 4.6353F, -0.6475F, -2.0512F, 0.0387F, -0.0202F));
+		PartDefinition Neckmiddle = neck.addOrReplaceChild("Neckmiddle", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, -0.3382F, -3.6729F, -0.7023F, -0.0848F, -0.0998F));
 
-		PartDefinition leftHand = leftArm2.addOrReplaceChild("leftHand", CubeListBuilder.create(), PartPose.offsetAndRotation(0.2F, 4.5F, -0.5F, 0.886F, -0.2748F, 0.218F));
+		PartDefinition cube_r11 = Neckmiddle.addOrReplaceChild("cube_r11", CubeListBuilder.create().texOffs(10, 61).addBox(-0.55F, -0.85F, -0.2F, 1.0F, 1.0F, 1.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.0872F, 1.1992F, -0.1307F, 0.4781F, 0.0671F, -0.1295F));
 
-		PartDefinition leftFinger = leftHand.addOrReplaceChild("leftFinger", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 0.4716F, -0.0024F, -0.3927F, 0.0F, 0.0F));
+		PartDefinition cube_r12 = Neckmiddle.addOrReplaceChild("cube_r12", CubeListBuilder.create().texOffs(7, 58).addBox(-0.6F, -0.45F, -0.175F, 1.0F, 1.0F, 4.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.2728F, 1.3617F, -3.8454F, 0.163F, -0.0097F, -0.2667F));
 
-		PartDefinition rightArm1 = chest.addOrReplaceChild("rightArm1", CubeListBuilder.create(), PartPose.offsetAndRotation(-3.0474F, 2.7395F, -2.4157F, -0.0861F, -0.0696F, 0.2183F));
+		PartDefinition neck2 = Neckmiddle.addOrReplaceChild("neck2", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 0.1322F, -3.9733F, -0.0859F, -0.123F, -0.3518F));
 
-		PartDefinition rightArm2 = rightArm1.addOrReplaceChild("rightArm2", CubeListBuilder.create(), PartPose.offsetAndRotation(-0.0941F, 4.6353F, -0.6475F, -1.5276F, -0.0387F, 0.0202F));
+		PartDefinition cube_r13 = neck2.addOrReplaceChild("cube_r13", CubeListBuilder.create().texOffs(73, 34).addBox(-0.55F, -0.5F, -0.2F, 1.0F, 1.0F, 3.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.01F, 2.3944F, -1.9966F, 0.4355F, -0.115F, 0.0906F));
 
-		PartDefinition rightHand = rightArm2.addOrReplaceChild("rightHand", CubeListBuilder.create(), PartPose.offsetAndRotation(-0.2F, 4.5F, -0.5F, 0.7343F, 0.3108F, -0.3105F));
+		PartDefinition neck5 = neck2.addOrReplaceChild("neck5", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 1.2207F, -2.7613F, 0.4863F, -0.1546F, -0.0812F));
 
-		PartDefinition rightFinger = rightHand.addOrReplaceChild("rightFinger", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 0.4716F, -0.0024F, -0.258F, -0.045F, -0.1687F));
+		PartDefinition cube_r14 = neck5.addOrReplaceChild("cube_r14", CubeListBuilder.create().texOffs(16, 74).addBox(-0.49F, 0.2F, -3.1F, 1.0F, 1.0F, 3.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.004F, 0.6105F, 0.2228F, 0.4451F, 0.0F, 0.0F));
 
-		PartDefinition neck1 = chest.addOrReplaceChild("neck1", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, -0.1661F, -3.6914F, -0.5477F, -0.2031F, -0.0791F));
+		PartDefinition neck6 = neck5.addOrReplaceChild("neck6", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 1.275F, -2.625F, 0.3927F, 0.0F, 0.0F));
 
-		PartDefinition cube_r10 = neck1.addOrReplaceChild("cube_r10", CubeListBuilder.create().texOffs(34, 44).addBox(-0.5F, -0.3F, -0.3F, 1.0F, 1.0F, 4.0F, new CubeDeformation(-0.2F)), PartPose.offsetAndRotation(0.0F, 0.4208F, -2.9F, -0.0873F, 0.0F, 0.0F));
+		PartDefinition cube_r15 = neck6.addOrReplaceChild("cube_r15", CubeListBuilder.create().texOffs(83, 91).addBox(-0.49F, 0.1F, -2.2F, 1.0F, 1.0F, 2.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.004F, 0.6105F, 0.1478F, 0.4451F, 0.0F, 0.0F));
 
-		PartDefinition neck2 = neck1.addOrReplaceChild("neck2", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, -0.1292F, -2.8F, -0.3124F, -0.2079F, 0.0666F));
+		PartDefinition Head = neck6.addOrReplaceChild("Head", CubeListBuilder.create(), PartPose.offsetAndRotation(0.01F, 1.7025F, -1.5219F, 0.5305F, 0.1277F, -0.1774F));
 
-		PartDefinition cube_r11 = neck2.addOrReplaceChild("cube_r11", CubeListBuilder.create().texOffs(0, 34).addBox(-0.5F, 0.6F, 1.3F, 1.0F, 1.0F, 4.0F, new CubeDeformation(-0.2F)), PartPose.offsetAndRotation(0.0F, -0.805F, -4.8573F, -0.0873F, 0.0F, 0.0F));
+		PartDefinition Lowerjawbase = Head.addOrReplaceChild("Lowerjawbase", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 1.8665F, -0.0063F, 0.5672F, 0.0F, 0.0F));
 
-		PartDefinition neck3 = neck2.addOrReplaceChild("neck3", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, -0.655F, -4.0573F, 0.6458F, 0.0F, 0.0F));
+		PartDefinition leftFace = Head.addOrReplaceChild("leftFace", CubeListBuilder.create(), PartPose.offset(-0.3F, -0.4936F, -2.0747F));
 
-		PartDefinition cube_r12 = neck3.addOrReplaceChild("cube_r12", CubeListBuilder.create().texOffs(45, 31).addBox(-0.5F, 0.7F, 0.0F, 1.0F, 1.0F, 3.0F, new CubeDeformation(-0.2F)), PartPose.offsetAndRotation(0.0F, -0.1069F, -2.7077F, -0.0524F, 0.0F, 0.0F));
+		PartDefinition rightFace = Head.addOrReplaceChild("rightFace", CubeListBuilder.create(), PartPose.offset(0.3F, -0.4936F, -2.0747F));
 
-		PartDefinition head = neck3.addOrReplaceChild("head", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 0.7137F, -3.7587F, 0.2182F, 0.0F, 0.0F));
+		PartDefinition Rightupperarm = Bodyfront.addOrReplaceChild("Rightupperarm", CubeListBuilder.create(), PartPose.offsetAndRotation(3.6633F, 4.6411F, -4.2824F, 1.0581F, 0.0861F, -0.2025F));
 
-		PartDefinition jaw = head.addOrReplaceChild("jaw", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 1.7548F, 0.6772F, -0.2783F, 0.0F, 0.0F));
+		PartDefinition Rightlowerarm = Rightupperarm.addOrReplaceChild("Rightlowerarm", CubeListBuilder.create(), PartPose.offsetAndRotation(-0.4758F, 6.8997F, 3.0632F, -1.7627F, -0.0967F, 0.18F));
 
-		PartDefinition leftLeg1 = Deinonychus.addOrReplaceChild("leftLeg1", CubeListBuilder.create(), PartPose.offsetAndRotation(3.0F, 0.5F, 0.9F, -0.1739F, 0.0151F, 0.0859F));
+		PartDefinition Righthand = Rightlowerarm.addOrReplaceChild("Righthand", CubeListBuilder.create(), PartPose.offsetAndRotation(0.6883F, 7.7602F, 0.1463F, 1.1232F, 0.0393F, 0.2329F));
 
-		PartDefinition leftLeg2 = leftLeg1.addOrReplaceChild("leftLeg2", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 7.1052F, 0.2362F, 1.6148F, -0.1308F, -0.0057F));
+		PartDefinition Leftupperarm = Bodyfront.addOrReplaceChild("Leftupperarm", CubeListBuilder.create(), PartPose.offsetAndRotation(-3.6433F, 4.6411F, -4.2824F, 0.0109F, -0.0861F, 0.2025F));
 
-		PartDefinition leftLeg3 = leftLeg2.addOrReplaceChild("leftLeg3", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 9.0946F, 0.178F, -0.8722F, -0.0334F, -0.0281F));
+		PartDefinition Leftlowerarm = Leftupperarm.addOrReplaceChild("Leftlowerarm", CubeListBuilder.create(), PartPose.offsetAndRotation(0.4758F, 6.8997F, 3.0632F, -1.6323F, -0.1175F, -0.1384F));
 
-		PartDefinition leftFoot = leftLeg3.addOrReplaceChild("leftFoot", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 3.7934F, -0.3088F, 1.0472F, 0.0F, 0.0F));
+		PartDefinition Lefthand = Leftlowerarm.addOrReplaceChild("Lefthand", CubeListBuilder.create(), PartPose.offsetAndRotation(-0.6883F, 7.7602F, 0.1463F, 1.1232F, -0.0393F, -0.2329F));
 
-		PartDefinition leftSickleClaw = leftFoot.addOrReplaceChild("leftSickleClaw", CubeListBuilder.create(), PartPose.offsetAndRotation(-0.5F, 0.0F, 0.0F, -0.3491F, 0.3054F, 0.0F));
+		PartDefinition bone = Bodyfront.addOrReplaceChild("bone", CubeListBuilder.create(), PartPose.offsetAndRotation(3.2805F, 4.1918F, -5.8087F, -0.0147F, 0.0183F, -0.0692F));
 
-		PartDefinition leftToes = leftFoot.addOrReplaceChild("leftToes", CubeListBuilder.create(), PartPose.offsetAndRotation(0.5F, 0.0F, -2.5F, 0.3491F, 0.0F, 0.0F));
+		PartDefinition bone4 = Bodyfront.addOrReplaceChild("bone4", CubeListBuilder.create(), PartPose.offsetAndRotation(-3.2605F, 4.1918F, -5.8087F, -0.0147F, -0.0183F, 0.0692F));
 
-		PartDefinition rightLeg1 = Deinonychus.addOrReplaceChild("rightLeg1", CubeListBuilder.create(), PartPose.offsetAndRotation(-3.0F, 0.5F, 0.9F, -0.8271F, -0.0643F, -0.059F));
+		PartDefinition Tailbase = Hips.addOrReplaceChild("Tailbase", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, -0.1562F, 2.932F, 0.0592F, -0.0436F, -0.0026F));
 
-		PartDefinition rightLeg2 = rightLeg1.addOrReplaceChild("rightLeg2", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 7.1052F, 0.2362F, 1.1759F, 0.1264F, -0.0341F));
+		PartDefinition cube_r16 = Tailbase.addOrReplaceChild("cube_r16", CubeListBuilder.create().texOffs(57, 62).addBox(-0.5F, -0.5F, -0.1F, 1.0F, 1.0F, 4.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.0F, 0.6948F, 0.2094F, 0.0131F, 0.0F, 0.0F));
 
-		PartDefinition rightLeg3 = rightLeg2.addOrReplaceChild("rightLeg3", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 9.0946F, 0.178F, -0.4744F, -0.0327F, 0.182F));
+		PartDefinition tail2 = Tailbase.addOrReplaceChild("tail2", CubeListBuilder.create().texOffs(18, 58).addBox(-0.5F, -0.1721F, -0.322F, 1.0F, 1.0F, 4.0F, new CubeDeformation(-0.15F))
+				.texOffs(21, 61).addBox(-0.5F, -0.1721F, 3.378F, 1.0F, 1.0F, 1.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.0F, 0.3039F, 3.964F, 0.2096F, -0.0427F, -0.0091F));
 
-		PartDefinition rightFoot = rightLeg3.addOrReplaceChild("rightFoot", CubeListBuilder.create(), PartPose.offsetAndRotation(0.3F, 3.7934F, -0.3088F, 0.4367F, 0.0395F, 0.0184F));
+		PartDefinition Tailmiddlebase = tail2.addOrReplaceChild("Tailmiddlebase", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 0.0002F, 3.9854F, 0.1141F, -0.0434F, -0.005F));
 
-		PartDefinition rightSickleClaw = rightFoot.addOrReplaceChild("rightSickleClaw", CubeListBuilder.create(), PartPose.offsetAndRotation(0.5F, 0.0F, 0.0F, -0.6981F, -0.3054F, 0.0F));
+		PartDefinition cube_r17 = Tailmiddlebase.addOrReplaceChild("cube_r17", CubeListBuilder.create().texOffs(19, 19).addBox(-0.5F, 0.3F, -0.95F, 1.0F, 1.0F, 7.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.0F, -0.4962F, 0.8873F, 0.0524F, 0.0F, 0.0F));
 
-		PartDefinition rightToes = rightFoot.addOrReplaceChild("rightToes", CubeListBuilder.create(), PartPose.offsetAndRotation(-0.5F, 0.0F, -2.5F, -0.2618F, 0.0F, 0.0F));
+		PartDefinition tail = Tailmiddlebase.addOrReplaceChild("tail", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, -0.6229F, 6.9076F, 0.0611F, 0.0F, 0.0F));
 
-		return LayerDefinition.create(meshdefinition, 80, 80);
+		PartDefinition cube_r18 = tail.addOrReplaceChild("cube_r18", CubeListBuilder.create().texOffs(43, 13).addBox(-0.5F, 0.3F, 11.4F, 1.0F, 1.0F, 1.0F, new CubeDeformation(-0.15F))
+				.texOffs(38, 8).addBox(-0.5F, 0.3F, 5.7F, 1.0F, 1.0F, 6.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.0F, 0.1267F, -6.0203F, 0.0524F, 0.0F, 0.0F));
+
+		PartDefinition Tailmiddleend = tail.addOrReplaceChild("Tailmiddleend", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, -0.4F, 6.0F, -0.027F, -0.0436F, 0.0012F));
+
+		PartDefinition cube_r19 = Tailmiddleend.addOrReplaceChild("cube_r19", CubeListBuilder.create().texOffs(32, 43).addBox(-0.5F, 0.2F, -0.5F, 1.0F, 1.0F, 6.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.0F, -0.0456F, 0.4856F, 0.0524F, 0.0F, 0.0F));
+
+		PartDefinition Tailend = Tailmiddleend.addOrReplaceChild("Tailend", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, -0.8877F, 5.908F, -0.0319F, -0.0872F, 0.0028F));
+
+		PartDefinition cube_r20 = Tailend.addOrReplaceChild("cube_r20", CubeListBuilder.create().texOffs(40, 0).addBox(-0.5F, 0.275F, -1.25F, 1.0F, 1.0F, 6.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.0F, 0.4474F, 1.027F, 0.0349F, 0.0F, 0.0F));
+
+		PartDefinition Tailend2 = Tailend.addOrReplaceChild("Tailend2", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, -0.2144F, 5.9262F, -0.023F, 0.0F, 0.0F));
+
+		PartDefinition cube_r21 = Tailend2.addOrReplaceChild("cube_r21", CubeListBuilder.create().texOffs(22, 41).addBox(-0.85F, -0.825F, -0.15F, 1.0F, 1.0F, 1.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.35F, 1.41F, 5.4601F, 0.0349F, -0.0349F, -0.0012F));
+
+		PartDefinition cube_r22 = Tailend2.addOrReplaceChild("cube_r22", CubeListBuilder.create().texOffs(17, 36).addBox(-0.5F, 0.275F, -0.425F, 1.0F, 1.0F, 6.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.0F, 0.5F, 0.0F, 0.0349F, 0.0F, 0.0F));
+
+		PartDefinition Tailend3 = Tailend2.addOrReplaceChild("Tailend3", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 0.3278F, 5.8848F, -0.0582F, -0.0871F, 0.0051F));
+
+		PartDefinition cube_r23 = Tailend3.addOrReplaceChild("cube_r23", CubeListBuilder.create().texOffs(36, 19).addBox(-0.5F, 0.25F, 0.0F, 1.0F, 1.0F, 6.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, 0.0349F, 0.0F, 0.0F));
+
+		PartDefinition Tailend4 = Tailend3.addOrReplaceChild("Tailend4", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, -0.2217F, 5.874F, -0.0231F, -0.0872F, 0.002F));
+
+		PartDefinition cube_r24 = Tailend4.addOrReplaceChild("cube_r24", CubeListBuilder.create().texOffs(0, 37).addBox(-0.5F, 0.25F, -0.2F, 1.0F, 1.0F, 6.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, 0.0349F, 0.0F, 0.0F));
+
+		PartDefinition Tailend5 = Tailend4.addOrReplaceChild("Tailend5", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, -0.1836F, 5.9018F, -0.0582F, -0.0871F, 0.0051F));
+
+		PartDefinition cube_r25 = Tailend5.addOrReplaceChild("cube_r25", CubeListBuilder.create().texOffs(15, 44).addBox(-0.5F, 0.25F, -0.4F, 1.0F, 1.0F, 6.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, 0.0349F, 0.0F, 0.0F));
+
+		PartDefinition Tailend6 = Tailend5.addOrReplaceChild("Tailend6", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, -0.1957F, 5.8092F, -0.0319F, -0.0872F, 0.0028F));
+
+		PartDefinition cube_r26 = Tailend6.addOrReplaceChild("cube_r26", CubeListBuilder.create().texOffs(38, 39).addBox(-0.5F, 0.25F, 5.175F, 1.0F, 1.0F, 1.0F, new CubeDeformation(-0.15F))
+				.texOffs(34, 35).addBox(-0.5F, 0.25F, -0.525F, 1.0F, 1.0F, 6.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, 0.0349F, 0.0F, 0.0F));
+
+		PartDefinition Tailend7 = Tailend6.addOrReplaceChild("Tailend7", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, -0.2371F, 5.8315F, -0.05F, -0.1743F, 0.0087F));
+
+		PartDefinition cube_r27 = Tailend7.addOrReplaceChild("cube_r27", CubeListBuilder.create().texOffs(0, 11).addBox(-0.5F, 0.275F, 0.0F, 1.0F, 1.0F, 8.0F, new CubeDeformation(-0.15F)), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, 0.0349F, 0.0F, 0.0F));
+
+		PartDefinition Rightthigh = Hips.addOrReplaceChild("Rightthigh", CubeListBuilder.create(), PartPose.offsetAndRotation(2.3F, 0.53F, -1.4203F, -0.2361F, 0.0F, 0.0F));
+
+		PartDefinition Rightshin = Rightthigh.addOrReplaceChild("Rightshin", CubeListBuilder.create(), PartPose.offsetAndRotation(0.5F, 12.0983F, 2.0304F, 1.819F, 0.0F, 0.0F));
+
+		PartDefinition Rightankle = Rightshin.addOrReplaceChild("Rightankle", CubeListBuilder.create(), PartPose.offsetAndRotation(-0.01F, 14.4685F, -1.392F, -0.7665F, 0.0F, 0.0F));
+
+		PartDefinition Rightfoot = Rightankle.addOrReplaceChild("Rightfoot", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 6.58F, 0.1203F, 0.9491F, 0.0F, 0.0F));
+
+		PartDefinition Rightfoot2 = Rightfoot.addOrReplaceChild("Rightfoot2", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 0.3916F, -2.7038F, -0.3686F, 0.0F, 0.0F));
+
+		PartDefinition Rightfoot3 = Rightankle.addOrReplaceChild("Rightfoot3", CubeListBuilder.create(), PartPose.offsetAndRotation(-1.0F, 5.3307F, -0.4623F, 0.0328F, 0.0F, 0.0F));
+
+		PartDefinition Rightfoot4 = Rightfoot3.addOrReplaceChild("Rightfoot4", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 0.6619F, -1.317F, -1.1976F, 0.0F, 0.0F));
+
+		PartDefinition Rightfoot5 = Rightfoot4.addOrReplaceChild("Rightfoot5", CubeListBuilder.create(), PartPose.offsetAndRotation(-0.5F, -0.3405F, -1.4082F, -0.8727F, 0.0F, 0.0F));
+
+		PartDefinition Leftthigh = Hips.addOrReplaceChild("Leftthigh", CubeListBuilder.create(), PartPose.offsetAndRotation(-2.3F, 0.53F, -1.4203F, -0.7597F, 0.0F, 0.0F));
+
+		PartDefinition Leftshin = Leftthigh.addOrReplaceChild("Leftshin", CubeListBuilder.create(), PartPose.offsetAndRotation(-0.5F, 12.0983F, 2.0304F, 1.0336F, 0.0F, 0.0F));
+
+		PartDefinition Leftankle = Leftshin.addOrReplaceChild("Leftankle", CubeListBuilder.create(), PartPose.offsetAndRotation(0.01F, 14.4685F, -1.392F, -0.592F, 0.0F, 0.0F));
+
+		PartDefinition Leftfoot = Leftankle.addOrReplaceChild("Leftfoot", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 6.58F, 0.1203F, 1.1673F, 0.0F, 0.0F));
+
+		PartDefinition Leftfoot2 = Leftfoot.addOrReplaceChild("Leftfoot2", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 0.3916F, -2.7038F, -0.2377F, 0.0F, 0.0F));
+
+		PartDefinition Leftfoot3 = Leftankle.addOrReplaceChild("Leftfoot3", CubeListBuilder.create(), PartPose.offsetAndRotation(1.0F, 5.3307F, -0.4623F, 0.0328F, 0.0F, 0.0F));
+
+		PartDefinition Leftfoot4 = Leftfoot3.addOrReplaceChild("Leftfoot4", CubeListBuilder.create(), PartPose.offsetAndRotation(0.0F, 0.6619F, -1.317F, -1.1976F, 0.0F, 0.0F));
+
+		PartDefinition Leftfoot5 = Leftfoot4.addOrReplaceChild("Leftfoot5", CubeListBuilder.create(), PartPose.offsetAndRotation(0.5F, -0.3405F, -1.4082F, -0.8727F, 0.0F, 0.0F));
+
+		PartDefinition bone2 = Hips.addOrReplaceChild("bone2", CubeListBuilder.create(), PartPose.offsetAndRotation(1.8434F, -0.9741F, -2.8797F, -0.1396F, 0.0F, 0.1745F));
+
+		PartDefinition bone3 = Hips.addOrReplaceChild("bone3", CubeListBuilder.create(), PartPose.offsetAndRotation(-1.8434F, -0.9741F, -2.8797F, -0.1396F, 0.0F, -0.1745F));
+
+		return LayerDefinition.create(meshdefinition, 120, 120);
 	}
 
 	@Override
