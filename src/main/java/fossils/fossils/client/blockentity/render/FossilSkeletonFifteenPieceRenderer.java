@@ -165,6 +165,8 @@ import fossils.fossils.client.blockentity.model.piscogavialis.PiscogavialisFossi
 import fossils.fossils.client.blockentity.model.piscogavialis.PiscogavialisFossilModel;
 import fossils.fossils.client.blockentity.model.platecarpus.PlatecarpusFossilFrameModel;
 import fossils.fossils.client.blockentity.model.platecarpus.PlatecarpusFossilModel;
+import fossils.fossils.client.blockentity.model.poposaurus.PoposaurusFossilFrameModel;
+import fossils.fossils.client.blockentity.model.poposaurus.PoposaurusFossilModel;
 import fossils.fossils.client.blockentity.model.probactrosaurus.ProbactrosaurusFossilFrameModel;
 import fossils.fossils.client.blockentity.model.probactrosaurus.ProbactrosaurusFossilModel;
 import fossils.fossils.client.blockentity.model.proterosuchus.ProterosuchusFossilFrameModel;
@@ -373,6 +375,7 @@ public class FossilSkeletonFifteenPieceRenderer implements BlockEntityRenderer<F
         type.put(FossilSkeletonFifteenPieceBlock.Types.ABELISAURUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/abelisaurus/stage_0.png"));
         type.put(FossilSkeletonFifteenPieceBlock.Types.GLOSSOTHERIUM, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/glossotherium/stage_0.png"));
         type.put(FossilSkeletonFifteenPieceBlock.Types.PISCOGAVIALIS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/piscogavialis/stage_0.png"));
+        type.put(FossilSkeletonFifteenPieceBlock.Types.POPOSAURUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/poposaurus/stage_0.png"));
     });
     public static final Map<FossilSkeletonFifteenPieceBlock.Type, ResourceLocation> FRAME_BY_TYPE = Util.make(Maps.newHashMap(), (type) -> {
         type.put(FossilSkeletonFifteenPieceBlock.Types.WUERHOSAURUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/wuerhosaurus/frame.png"));
@@ -488,6 +491,7 @@ public class FossilSkeletonFifteenPieceRenderer implements BlockEntityRenderer<F
         type.put(FossilSkeletonFifteenPieceBlock.Types.ABELISAURUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/abelisaurus/frame.png"));
         type.put(FossilSkeletonFifteenPieceBlock.Types.GLOSSOTHERIUM, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/glossotherium/frame.png"));
         type.put(FossilSkeletonFifteenPieceBlock.Types.PISCOGAVIALIS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/piscogavialis/frame.png"));
+        type.put(FossilSkeletonFifteenPieceBlock.Types.POPOSAURUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/poposaurus/frame.png"));
     });
 
     public static Map<FossilSkeletonFifteenPieceBlock.Type, SkullModelBase> createFossilRenderers(EntityModelSet p_173662_) {
@@ -605,6 +609,7 @@ public class FossilSkeletonFifteenPieceRenderer implements BlockEntityRenderer<F
         builder.put(FossilSkeletonFifteenPieceBlock.Types.ABELISAURUS, new AbelisaurusFossilModel(p_173662_.bakeLayer(ClientEvents.ABELISAURUS)));
         builder.put(FossilSkeletonFifteenPieceBlock.Types.GLOSSOTHERIUM, new GlossotheriumFossilModel(p_173662_.bakeLayer(ClientEvents.GLOSSOTHERIUM)));
         builder.put(FossilSkeletonFifteenPieceBlock.Types.PISCOGAVIALIS, new PiscogavialisFossilModel(p_173662_.bakeLayer(ClientEvents.PISCOGAVIALIS)));
+        builder.put(FossilSkeletonFifteenPieceBlock.Types.POPOSAURUS, new PoposaurusFossilModel(p_173662_.bakeLayer(ClientEvents.POPOSAURUS)));
         return builder.build();
     }
 
@@ -723,6 +728,7 @@ public class FossilSkeletonFifteenPieceRenderer implements BlockEntityRenderer<F
         builder.put(FossilSkeletonFifteenPieceBlock.Types.ABELISAURUS, new AbelisaurusFossilFrameModel(p_173662_.bakeLayer(ClientEvents.ABELISAURUS_FRAME)));
         builder.put(FossilSkeletonFifteenPieceBlock.Types.GLOSSOTHERIUM, new GlossotheriumFossilFrameModel(p_173662_.bakeLayer(ClientEvents.GLOSSOTHERIUM_FRAME)));
         builder.put(FossilSkeletonFifteenPieceBlock.Types.PISCOGAVIALIS, new PiscogavialisFossilFrameModel(p_173662_.bakeLayer(ClientEvents.PISCOGAVIALIS_FRAME)));
+        builder.put(FossilSkeletonFifteenPieceBlock.Types.POPOSAURUS, new PoposaurusFossilFrameModel(p_173662_.bakeLayer(ClientEvents.POPOSAURUS_FRAME)));
         return builder.build();
     }
 
@@ -1204,6 +1210,10 @@ public class FossilSkeletonFifteenPieceRenderer implements BlockEntityRenderer<F
             float scale = 0.46F;
             pose.scale(-scale, -scale, scale);
             pose.translate(0F, -2.05F, 0F);
+        } else if (FossilSkeletonFifteenPieceBlock$type == FossilSkeletonFifteenPieceBlock.Types.POPOSAURUS) {
+            float scale = 0.46F;
+            pose.scale(-scale, -scale, scale);
+            pose.translate(0F, 0.66F, 0F);
         } else {
             float scale = 1.0F;
             pose.scale(-scale, -scale, scale);
@@ -1442,6 +1452,8 @@ public class FossilSkeletonFifteenPieceRenderer implements BlockEntityRenderer<F
             resourceLocation = new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/glossotherium/stage_" + fossilLevel + ".png");
         } else if (type == FossilSkeletonFifteenPieceBlock.Types.PISCOGAVIALIS) {
             resourceLocation = new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/piscogavialis/stage_" + fossilLevel + ".png");
+        } else if (type == FossilSkeletonFifteenPieceBlock.Types.POPOSAURUS) {
+            resourceLocation = new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/poposaurus/stage_" + fossilLevel + ".png");
         } else resourceLocation = SKIN_BY_TYPE.get(type);
         return RenderType.entityCutoutNoCullZOffset(resourceLocation);
 

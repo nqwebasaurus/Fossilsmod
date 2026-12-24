@@ -188,14 +188,6 @@ public class FossilSkeletonTenPieceBlock extends BaseEntityBlock implements Simp
 				stack.shrink(1);
 			}
 			return InteractionResult.sidedSuccess(world.isClientSide);
-		} else if (item == FossilItems.POPOSAURUS.get() && state.getValue(FOSSIL_LEVEL) != 9 && type == Types.POPOSAURUS) {
-			fossilLevel = state.getValue(FOSSIL_LEVEL);
-			world.setBlockAndUpdate(pos, state.setValue(FOSSIL_LEVEL, fossilLevel + 1));
-			world.playSound(player, pos, SoundEvents.BONE_BLOCK_PLACE, SoundSource.BLOCKS);
-			if (!player.isCreative()) {
-				stack.shrink(1);
-			}
-			return InteractionResult.sidedSuccess(world.isClientSide);
 		} else if (item == FossilItems.STAHLECKERIA.get() && state.getValue(FOSSIL_LEVEL) != 9 && type == Types.STAHLECKERIA) {
 			fossilLevel = state.getValue(FOSSIL_LEVEL);
 			world.setBlockAndUpdate(pos, state.setValue(FOSSIL_LEVEL, fossilLevel + 1));
@@ -1572,6 +1564,14 @@ public class FossilSkeletonTenPieceBlock extends BaseEntityBlock implements Simp
 				stack.shrink(1);
 			}
 			return InteractionResult.sidedSuccess(world.isClientSide);
+		}  else if (item == FossilItems.EFFIGIA.get() && state.getValue(FOSSIL_LEVEL) != 9 && type == Types.EFFIGIA) {
+			fossilLevel = state.getValue(FOSSIL_LEVEL);
+			world.setBlockAndUpdate(pos, state.setValue(FOSSIL_LEVEL, fossilLevel + 1));
+			world.playSound(player, pos, SoundEvents.BONE_BLOCK_PLACE, SoundSource.BLOCKS);
+			if (!player.isCreative()) {
+				stack.shrink(1);
+			}
+			return InteractionResult.sidedSuccess(world.isClientSide);
 		} else return super.use(state, world, pos, player, hand, hit);
 	}
 
@@ -1587,7 +1587,6 @@ public class FossilSkeletonTenPieceBlock extends BaseEntityBlock implements Simp
 		ENDOTHIODONBATHYSTOMA,
 		NIGERPETON,
 		ARIZONASAURUS,
-		POPOSAURUS,
 		PLACERIAS,
 		STAHLECKERIA,
 		STAGONOLEPIS,
@@ -1761,6 +1760,7 @@ public class FossilSkeletonTenPieceBlock extends BaseEntityBlock implements Simp
 		CELEBOCHOERUS,
 		CAUPEDACTYLUS,
 		STAURIKOSAURUS,
+		EFFIGIA,
 		NASUTOCERATOPS;
 	}
 

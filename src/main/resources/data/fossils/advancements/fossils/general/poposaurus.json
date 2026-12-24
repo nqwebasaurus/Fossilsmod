@@ -12,7 +12,7 @@
                   "fossils:poposaurus_fossil"
                 ],
                 "state": {
-                  "fossil_level": "9"
+                  "fossil_level": "14"
                 }
               }
             }
@@ -35,7 +35,7 @@
     "description": {
       "translate": "advancements.fossils.poposaurus.description"
     },
-    "frame": "task",
+    "frame": "goal",
     "hidden": false,
     "icon": {
       "item": "fossils:poposaurus_fossil"
@@ -50,5 +50,8 @@
       "finish_poposaurus"
     ]
   ],
+  "rewards": {
+    "experience": 100
+  },
   "sends_telemetry_event": true
 }

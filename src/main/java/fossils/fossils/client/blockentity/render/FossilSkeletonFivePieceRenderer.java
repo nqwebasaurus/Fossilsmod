@@ -357,7 +357,6 @@ public class FossilSkeletonFivePieceRenderer implements BlockEntityRenderer<Foss
 		type.put(FossilSkeletonFivePieceBlock.Types.GEIKIAELGINENSIS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/geikiaelginensis/stage_0.png"));
 		type.put(FossilSkeletonFivePieceBlock.Types.IKRANDRACO, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/ikrandraco/stage_0.png"));
 		type.put(FossilSkeletonFivePieceBlock.Types.LAGOSUCHUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/lagosuchus/stage_0.png"));
-		type.put(FossilSkeletonFivePieceBlock.Types.EFFIGIA, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/effigia/stage_0.png"));
 		type.put(FossilSkeletonFivePieceBlock.Types.BERTHASAURA, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/berthasaura/stage_0.png"));
 		type.put(FossilSkeletonFivePieceBlock.Types.PSITTACOSAURUSLUJIATUNENSIS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/psittacosauruslujiatunensis/stage_0.png"));
 		type.put(FossilSkeletonFivePieceBlock.Types.CHAOYANGOPTERUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/chaoyangopterus/stage_0.png"));
@@ -490,7 +489,6 @@ public class FossilSkeletonFivePieceRenderer implements BlockEntityRenderer<Foss
 		type.put(FossilSkeletonFivePieceBlock.Types.GEIKIAELGINENSIS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/geikiaelginensis/frame.png"));
 		type.put(FossilSkeletonFivePieceBlock.Types.IKRANDRACO, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/ikrandraco/frame.png"));
 		type.put(FossilSkeletonFivePieceBlock.Types.LAGOSUCHUS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/lagosuchus/frame.png"));
-		type.put(FossilSkeletonFivePieceBlock.Types.EFFIGIA, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/effigia/frame.png"));
 		type.put(FossilSkeletonFivePieceBlock.Types.BERTHASAURA, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/berthasaura/frame.png"));
 		type.put(FossilSkeletonFivePieceBlock.Types.PSITTACOSAURUSLUJIATUNENSIS, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/psittacosauruslujiatunensis/frame.png"));
 		type.put(FossilSkeletonFivePieceBlock.Types.BEELZEBUFO, new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/beelzebufo/frame.png"));
@@ -625,7 +623,6 @@ public class FossilSkeletonFivePieceRenderer implements BlockEntityRenderer<Foss
 		builder.put(FossilSkeletonFivePieceBlock.Types.GEIKIAELGINENSIS, new GeikiaelginensisFossilModel(p_173662_.bakeLayer(ClientEvents.GEIKIAELGINENSIS)));
 		builder.put(FossilSkeletonFivePieceBlock.Types.IKRANDRACO, new IkrandracoFossilModel(p_173662_.bakeLayer(ClientEvents.IKRANDRACO)));
 		builder.put(FossilSkeletonFivePieceBlock.Types.LAGOSUCHUS, new LagosuchusFossilModel(p_173662_.bakeLayer(ClientEvents.LAGOSUCHUS)));
-		builder.put(FossilSkeletonFivePieceBlock.Types.EFFIGIA, new EffigiaFossilModel(p_173662_.bakeLayer(ClientEvents.EFFIGIA)));
 		builder.put(FossilSkeletonFivePieceBlock.Types.BERTHASAURA, new BerthasauraFossilModel(p_173662_.bakeLayer(ClientEvents.BERTHASAURA)));
 		builder.put(FossilSkeletonFivePieceBlock.Types.PSITTACOSAURUSLUJIATUNENSIS, new PsittacosauruslujiatunensisFossilModel(p_173662_.bakeLayer(ClientEvents.PSITTACOSAURUSLUJIATUNENSIS)));
 		builder.put(FossilSkeletonFivePieceBlock.Types.BEELZEBUFO, new BeelzebufoFossilModel(p_173662_.bakeLayer(ClientEvents.BEELZEBUFO)));
@@ -762,7 +759,6 @@ public class FossilSkeletonFivePieceRenderer implements BlockEntityRenderer<Foss
 		builder.put(FossilSkeletonFivePieceBlock.Types.GEIKIAELGINENSIS, new GeikiaelginensisFossilFrameModel(p_173662_.bakeLayer(ClientEvents.GEIKIAELGINENSIS_FRAME)));
 		builder.put(FossilSkeletonFivePieceBlock.Types.IKRANDRACO, new IkrandracoFossilFrameModel(p_173662_.bakeLayer(ClientEvents.IKRANDRACO_FRAME)));
 		builder.put(FossilSkeletonFivePieceBlock.Types.LAGOSUCHUS, new LagosuchusFossilFrameModel(p_173662_.bakeLayer(ClientEvents.LAGOSUCHUS_FRAME)));
-		builder.put(FossilSkeletonFivePieceBlock.Types.EFFIGIA, new EffigiaFossilFrameModel(p_173662_.bakeLayer(ClientEvents.EFFIGIA_FRAME)));
 		builder.put(FossilSkeletonFivePieceBlock.Types.BERTHASAURA, new BerthasauraFossilFrameModel(p_173662_.bakeLayer(ClientEvents.BERTHASAURA_FRAME)));
 		builder.put(FossilSkeletonFivePieceBlock.Types.PSITTACOSAURUSLUJIATUNENSIS, new PsittacosauruslujiatunensisFossilFrameModel(p_173662_.bakeLayer(ClientEvents.PSITTACOSAURUSLUJIATUNENSIS_FRAME)));
 		builder.put(FossilSkeletonFivePieceBlock.Types.BEELZEBUFO, new BeelzebufoFossilFrameModel(p_173662_.bakeLayer(ClientEvents.BEELZEBUFO_FRAME)));
@@ -1130,14 +1126,14 @@ public class FossilSkeletonFivePieceRenderer implements BlockEntityRenderer<Foss
                 pose.translate(0F, 0.72F, 0F);
             }
             case TERATERPETON -> {
-                scale = 0.5686F;
+                scale = 0.26F;
                 pose.scale(-scale, -scale, scale);
-                pose.translate(0F, 0.26F, 0F);
+                pose.translate(0F, 2.35F, 0F);
             }
             case INCISIVOSAURUS -> {
-                scale = 0.34F;
+                scale = 0.26F;
                 pose.scale(-scale, -scale, scale);
-                pose.translate(0F, 1.5F, 0F);
+                pose.translate(0F, 2.34F, 0F);
             }
             case LITARGOSUCHUS -> {
                 scale = 0.28F;
@@ -1163,11 +1159,6 @@ public class FossilSkeletonFivePieceRenderer implements BlockEntityRenderer<Foss
                 scale = 0.145F;
                 pose.scale(-scale, -scale, scale);
                 pose.translate(0F, 5.45F, 0F);
-            }
-            case EFFIGIA -> {
-                scale = 0.355F;
-                pose.scale(-scale, -scale, scale);
-                pose.translate(0F, 1.33F, 0F);
             }
             case BERTHASAURA -> {
                 scale = 0.19F;
@@ -1678,8 +1669,6 @@ public class FossilSkeletonFivePieceRenderer implements BlockEntityRenderer<Foss
 			resourceLocation = new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/ikrandraco/stage_" + fossilLevel + ".png");
 		} else if (type == FossilSkeletonFivePieceBlock.Types.LAGOSUCHUS) {
 			resourceLocation = new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/lagosuchus/stage_" + fossilLevel + ".png");
-		} else if (type == FossilSkeletonFivePieceBlock.Types.EFFIGIA) {
-			resourceLocation = new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/effigia/stage_" + fossilLevel + ".png");
 		} else if (type == FossilSkeletonFivePieceBlock.Types.BERTHASAURA) {
 			resourceLocation = new ResourceLocation(FossilMod.MOD_ID, "textures/block/skeletons/berthasaura/stage_" + fossilLevel + ".png");
 		} else if (type == FossilSkeletonFivePieceBlock.Types.PSITTACOSAURUSLUJIATUNENSIS) {

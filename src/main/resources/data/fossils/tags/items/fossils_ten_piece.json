@@ -8,7 +8,6 @@
 		"fossils:nigerpeton_fossil",
 		"fossils:placerias_fossil",
 		"fossils:arizonasaurus_fossil",
-		"fossils:poposaurus_fossil",
 		"fossils:stahleckeria_fossil",
 		"fossils:stagonolepis_fossil",
 		"fossils:guanlong_fossil",
@@ -180,6 +179,7 @@
 		"fossils:rusingoryx_fossil",
 		"fossils:celebochoerus_fossil",
 		"fossils:caupedactylus_fossil",
-		"fossils:staurikosaurus_fossil"
+		"fossils:staurikosaurus_fossil",
+		"fossils:effigia_fossil"
 	]
 }
